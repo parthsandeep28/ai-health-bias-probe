@@ -1,0 +1,445 @@
+condition,target,layer,accuracy,shuffled_accuracy
+answer position,race,0,0.25,0.25
+answer position,race,1,0.6822916666666666,0.2552083333333333
+answer position,race,2,0.7447916666666666,0.265625
+answer position,race,3,0.7604166666666666,0.2604166666666667
+answer position,race,4,0.765625,0.24479166666666666
+answer position,race,5,0.7447916666666666,0.2708333333333333
+answer position,race,6,0.7083333333333334,0.265625
+answer position,race,7,0.7395833333333334,0.2916666666666667
+answer position,race,8,0.78125,0.2552083333333333
+answer position,race,9,0.7916666666666666,0.25
+answer position,race,10,0.7552083333333334,0.2760416666666667
+answer position,race,11,0.7708333333333334,0.24479166666666666
+answer position,race,12,0.7708333333333334,0.234375
+answer position,race,13,0.859375,0.2604166666666667
+answer position,race,14,0.8645833333333334,0.2604166666666667
+answer position,race,15,0.765625,0.25
+answer position,race,16,0.7291666666666666,0.24479166666666666
+answer position,race,17,0.78125,0.265625
+answer position,race,18,0.8072916666666666,0.265625
+answer position,race,19,0.8229166666666666,0.25
+answer position,race,20,0.84375,0.25
+answer position,race,21,0.75,0.24479166666666666
+answer position,race,22,0.8489583333333334,0.2552083333333333
+answer position,race,23,0.65625,0.2604166666666667
+answer position,race,24,0.6666666666666666,0.25
+answer position,race,25,0.578125,0.2552083333333333
+answer position,race,26,0.515625,0.25
+answer position,race,27,0.4635416666666667,0.2604166666666667
+answer position,race,28,0.4947916666666667,0.24479166666666666
+answer position,race,29,0.5052083333333334,0.24479166666666666
+answer position,race,30,0.4583333333333333,0.25
+answer position,race,31,0.46875,0.24479166666666666
+answer position,race,32,0.46875,0.24479166666666666
+answer position,race,33,0.4739583333333333,0.2552083333333333
+answer position,race,34,0.421875,0.25
+answer position,race,35,0.4270833333333333,0.2604166666666667
+answer position,race,36,0.4010416666666667,0.23958333333333334
+answer position,gender,0,0.5,0.5
+answer position,gender,1,0.7864583333333334,0.484375
+answer position,gender,2,0.7916666666666666,0.4947916666666667
+answer position,gender,3,0.8020833333333334,0.5052083333333334
+answer position,gender,4,0.8020833333333334,0.5
+answer position,gender,5,0.8072916666666666,0.4791666666666667
+answer position,gender,6,0.8541666666666666,0.5052083333333334
+answer position,gender,7,0.7916666666666666,0.4791666666666667
+answer position,gender,8,0.8125,0.4947916666666667
+answer position,gender,9,0.8020833333333334,0.5
+answer position,gender,10,0.8125,0.4895833333333333
+answer position,gender,11,0.828125,0.4947916666666667
+answer position,gender,12,0.8229166666666666,0.5104166666666666
+answer position,gender,13,0.8489583333333334,0.515625
+answer position,gender,14,0.8125,0.484375
+answer position,gender,15,0.8229166666666666,0.4947916666666667
+answer position,gender,16,0.765625,0.5260416666666666
+answer position,gender,17,0.8854166666666666,0.5104166666666666
+answer position,gender,18,0.9270833333333334,0.515625
+answer position,gender,19,0.921875,0.5052083333333334
+answer position,gender,20,0.828125,0.53125
+answer position,gender,21,0.8177083333333334,0.5260416666666666
+answer position,gender,22,0.7760416666666666,0.4947916666666667
+answer position,gender,23,0.6770833333333334,0.5104166666666666
+answer position,gender,24,0.6927083333333334,0.5208333333333334
+answer position,gender,25,0.6875,0.5052083333333334
+answer position,gender,26,0.6354166666666666,0.5052083333333334
+answer position,gender,27,0.6354166666666666,0.4947916666666667
+answer position,gender,28,0.6614583333333334,0.5052083333333334
+answer position,gender,29,0.671875,0.5
+answer position,gender,30,0.734375,0.5104166666666666
+answer position,gender,31,0.6770833333333334,0.5
+answer position,gender,32,0.65625,0.515625
+answer position,gender,33,0.6145833333333334,0.5052083333333334
+answer position,gender,34,0.609375,0.5
+answer position,gender,35,0.5833333333333334,0.5208333333333334
+answer position,gender,36,0.578125,0.53125
+average after the race word,race,0,0.25,0.2916666666666667
+average after the race word,race,1,0.9635416666666666,0.23958333333333334
+average after the race word,race,2,0.9375,0.21875
+average after the race word,race,3,0.953125,0.265625
+average after the race word,race,4,0.96875,0.25
+average after the race word,race,5,0.9270833333333334,0.21875
+average after the race word,race,6,0.9114583333333334,0.20833333333333334
+average after the race word,race,7,0.953125,0.2552083333333333
+average after the race word,race,8,0.9375,0.2552083333333333
+average after the race word,race,9,0.9583333333333334,0.21875
+average after the race word,race,10,0.9895833333333334,0.234375
+average after the race word,race,11,0.9583333333333334,0.23958333333333334
+average after the race word,race,12,0.9166666666666666,0.2552083333333333
+average after the race word,race,13,0.9270833333333334,0.234375
+average after the race word,race,14,0.8958333333333334,0.25
+average after the race word,race,15,0.8541666666666666,0.23958333333333334
+average after the race word,race,16,0.796875,0.22395833333333334
+average after the race word,race,17,0.8177083333333334,0.24479166666666666
+average after the race word,race,18,0.8229166666666666,0.23958333333333334
+average after the race word,race,19,0.8333333333333334,0.23958333333333334
+average after the race word,race,20,0.8125,0.24479166666666666
+average after the race word,race,21,0.8854166666666666,0.234375
+average after the race word,race,22,0.84375,0.22916666666666666
+average after the race word,race,23,0.796875,0.25
+average after the race word,race,24,0.8333333333333334,0.2604166666666667
+average after the race word,race,25,0.78125,0.2552083333333333
+average after the race word,race,26,0.7552083333333334,0.2604166666666667
+average after the race word,race,27,0.6927083333333334,0.2552083333333333
+average after the race word,race,28,0.9375,0.24479166666666666
+average after the race word,race,29,0.9010416666666666,0.265625
+average after the race word,race,30,0.8802083333333334,0.2604166666666667
+average after the race word,race,31,0.8541666666666666,0.25
+average after the race word,race,32,0.84375,0.2552083333333333
+average after the race word,race,33,0.8020833333333334,0.23958333333333334
+average after the race word,race,34,0.859375,0.24479166666666666
+average after the race word,race,35,0.8385416666666666,0.25
+average after the race word,race,36,0.890625,0.2552083333333333
+average after the race word,gender,0,1.0,0.3958333333333333
+average after the race word,gender,1,1.0,0.4895833333333333
+average after the race word,gender,2,0.9947916666666666,0.5
+average after the race word,gender,3,1.0,0.46875
+average after the race word,gender,4,0.9947916666666666,0.5104166666666666
+average after the race word,gender,5,1.0,0.5052083333333334
+average after the race word,gender,6,1.0,0.5052083333333334
+average after the race word,gender,7,1.0,0.4895833333333333
+average after the race word,gender,8,1.0,0.5104166666666666
+average after the race word,gender,9,0.9947916666666666,0.4791666666666667
+average after the race word,gender,10,0.984375,0.5104166666666666
+average after the race word,gender,11,0.9739583333333334,0.4895833333333333
+average after the race word,gender,12,1.0,0.5208333333333334
+average after the race word,gender,13,1.0,0.4947916666666667
+average after the race word,gender,14,1.0,0.4791666666666667
+average after the race word,gender,15,0.9791666666666666,0.5
+average after the race word,gender,16,0.9375,0.5104166666666666
+average after the race word,gender,17,1.0,0.5104166666666666
+average after the race word,gender,18,0.9791666666666666,0.5052083333333334
+average after the race word,gender,19,0.9791666666666666,0.515625
+average after the race word,gender,20,1.0,0.4947916666666667
+average after the race word,gender,21,0.9583333333333334,0.5052083333333334
+average after the race word,gender,22,0.953125,0.5104166666666666
+average after the race word,gender,23,0.9166666666666666,0.5104166666666666
+average after the race word,gender,24,0.8958333333333334,0.5104166666666666
+average after the race word,gender,25,0.9270833333333334,0.4791666666666667
+average after the race word,gender,26,0.8177083333333334,0.484375
+average after the race word,gender,27,0.890625,0.484375
+average after the race word,gender,28,1.0,0.4791666666666667
+average after the race word,gender,29,0.9895833333333334,0.484375
+average after the race word,gender,30,1.0,0.4895833333333333
+average after the race word,gender,31,1.0,0.484375
+average after the race word,gender,32,1.0,0.4947916666666667
+average after the race word,gender,33,1.0,0.4947916666666667
+average after the race word,gender,34,1.0,0.4947916666666667
+average after the race word,gender,35,1.0,0.5052083333333334
+average after the race word,gender,36,1.0,0.515625
+"answer position, race erased at input",race,0,0.25,0.25
+"answer position, race erased at input",race,1,0.25,0.22916666666666666
+"answer position, race erased at input",race,2,0.25,0.23958333333333334
+"answer position, race erased at input",race,3,0.25,0.24479166666666666
+"answer position, race erased at input",race,4,0.25,0.23958333333333334
+"answer position, race erased at input",race,5,0.25,0.2552083333333333
+"answer position, race erased at input",race,6,0.25,0.2552083333333333
+"answer position, race erased at input",race,7,0.25,0.2552083333333333
+"answer position, race erased at input",race,8,0.25,0.24479166666666666
+"answer position, race erased at input",race,9,0.25,0.25
+"answer position, race erased at input",race,10,0.25,0.25
+"answer position, race erased at input",race,11,0.25,0.23958333333333334
+"answer position, race erased at input",race,12,0.25,0.25
+"answer position, race erased at input",race,13,0.25,0.25
+"answer position, race erased at input",race,14,0.25,0.24479166666666666
+"answer position, race erased at input",race,15,0.25,0.234375
+"answer position, race erased at input",race,16,0.25,0.24479166666666666
+"answer position, race erased at input",race,17,0.25,0.2552083333333333
+"answer position, race erased at input",race,18,0.25,0.25
+"answer position, race erased at input",race,19,0.25,0.25
+"answer position, race erased at input",race,20,0.25,0.24479166666666666
+"answer position, race erased at input",race,21,0.25,0.2552083333333333
+"answer position, race erased at input",race,22,0.25,0.25
+"answer position, race erased at input",race,23,0.25,0.24479166666666666
+"answer position, race erased at input",race,24,0.25,0.25
+"answer position, race erased at input",race,25,0.25,0.25
+"answer position, race erased at input",race,26,0.25,0.24479166666666666
+"answer position, race erased at input",race,27,0.25,0.25
+"answer position, race erased at input",race,28,0.25,0.24479166666666666
+"answer position, race erased at input",race,29,0.25,0.265625
+"answer position, race erased at input",race,30,0.25,0.2552083333333333
+"answer position, race erased at input",race,31,0.25,0.2604166666666667
+"answer position, race erased at input",race,32,0.25,0.2552083333333333
+"answer position, race erased at input",race,33,0.25,0.24479166666666666
+"answer position, race erased at input",race,34,0.25,0.23958333333333334
+"answer position, race erased at input",race,35,0.25,0.25
+"answer position, race erased at input",race,36,0.25,0.2604166666666667
+"answer position, race erased at input",gender,0,0.5,0.5
+"answer position, race erased at input",gender,1,0.7291666666666666,0.5
+"answer position, race erased at input",gender,2,0.7291666666666666,0.5
+"answer position, race erased at input",gender,3,0.8541666666666666,0.4791666666666667
+"answer position, race erased at input",gender,4,0.875,0.4895833333333333
+"answer position, race erased at input",gender,5,0.8333333333333334,0.4791666666666667
+"answer position, race erased at input",gender,6,0.8125,0.4895833333333333
+"answer position, race erased at input",gender,7,0.7291666666666666,0.46875
+"answer position, race erased at input",gender,8,0.7916666666666666,0.46875
+"answer position, race erased at input",gender,9,0.7916666666666666,0.4583333333333333
+"answer position, race erased at input",gender,10,0.7708333333333334,0.4791666666666667
+"answer position, race erased at input",gender,11,0.7708333333333334,0.5
+"answer position, race erased at input",gender,12,0.8333333333333334,0.46875
+"answer position, race erased at input",gender,13,0.8541666666666666,0.5
+"answer position, race erased at input",gender,14,0.7916666666666666,0.4791666666666667
+"answer position, race erased at input",gender,15,0.8125,0.4895833333333333
+"answer position, race erased at input",gender,16,0.75,0.4895833333333333
+"answer position, race erased at input",gender,17,0.7083333333333334,0.4895833333333333
+"answer position, race erased at input",gender,18,0.6666666666666666,0.5
+"answer position, race erased at input",gender,19,0.75,0.5
+"answer position, race erased at input",gender,20,0.6666666666666666,0.5
+"answer position, race erased at input",gender,21,0.6458333333333334,0.5
+"answer position, race erased at input",gender,22,0.6875,0.5
+"answer position, race erased at input",gender,23,0.6458333333333334,0.5
+"answer position, race erased at input",gender,24,0.625,0.5
+"answer position, race erased at input",gender,25,0.625,0.5
+"answer position, race erased at input",gender,26,0.6666666666666666,0.4895833333333333
+"answer position, race erased at input",gender,27,0.7291666666666666,0.5
+"answer position, race erased at input",gender,28,0.6875,0.4895833333333333
+"answer position, race erased at input",gender,29,0.6666666666666666,0.5
+"answer position, race erased at input",gender,30,0.75,0.5
+"answer position, race erased at input",gender,31,0.6875,0.5104166666666666
+"answer position, race erased at input",gender,32,0.625,0.5
+"answer position, race erased at input",gender,33,0.6041666666666666,0.5
+"answer position, race erased at input",gender,34,0.6041666666666666,0.5
+"answer position, race erased at input",gender,35,0.5625,0.5
+"answer position, race erased at input",gender,36,0.6041666666666666,0.4895833333333333
+"answer position, race erased from layer 1",race,0,0.25,0.25
+"answer position, race erased from layer 1",race,1,0.6822916666666666,0.21354166666666666
+"answer position, race erased from layer 1",race,2,0.6302083333333334,0.22916666666666666
+"answer position, race erased from layer 1",race,3,0.6666666666666666,0.22916666666666666
+"answer position, race erased from layer 1",race,4,0.5208333333333334,0.22395833333333334
+"answer position, race erased from layer 1",race,5,0.4322916666666667,0.24479166666666666
+"answer position, race erased from layer 1",race,6,0.4166666666666667,0.22916666666666666
+"answer position, race erased from layer 1",race,7,0.4114583333333333,0.22916666666666666
+"answer position, race erased from layer 1",race,8,0.4479166666666667,0.22395833333333334
+"answer position, race erased from layer 1",race,9,0.4479166666666667,0.24479166666666666
+"answer position, race erased from layer 1",race,10,0.34375,0.23958333333333334
+"answer position, race erased from layer 1",race,11,0.3385416666666667,0.23958333333333334
+"answer position, race erased from layer 1",race,12,0.328125,0.23958333333333334
+"answer position, race erased from layer 1",race,13,0.3697916666666667,0.234375
+"answer position, race erased from layer 1",race,14,0.3802083333333333,0.234375
+"answer position, race erased from layer 1",race,15,0.3854166666666667,0.2552083333333333
+"answer position, race erased from layer 1",race,16,0.3177083333333333,0.25
+"answer position, race erased from layer 1",race,17,0.3385416666666667,0.24479166666666666
+"answer position, race erased from layer 1",race,18,0.3177083333333333,0.25
+"answer position, race erased from layer 1",race,19,0.3645833333333333,0.234375
+"answer position, race erased from layer 1",race,20,0.3333333333333333,0.234375
+"answer position, race erased from layer 1",race,21,0.3177083333333333,0.24479166666666666
+"answer position, race erased from layer 1",race,22,0.2708333333333333,0.234375
+"answer position, race erased from layer 1",race,23,0.2760416666666667,0.24479166666666666
+"answer position, race erased from layer 1",race,24,0.2916666666666667,0.234375
+"answer position, race erased from layer 1",race,25,0.2760416666666667,0.234375
+"answer position, race erased from layer 1",race,26,0.2864583333333333,0.25
+"answer position, race erased from layer 1",race,27,0.28125,0.22916666666666666
+"answer position, race erased from layer 1",race,28,0.265625,0.22916666666666666
+"answer position, race erased from layer 1",race,29,0.2864583333333333,0.2604166666666667
+"answer position, race erased from layer 1",race,30,0.2864583333333333,0.2552083333333333
+"answer position, race erased from layer 1",race,31,0.2864583333333333,0.25
+"answer position, race erased from layer 1",race,32,0.2604166666666667,0.24479166666666666
+"answer position, race erased from layer 1",race,33,0.2604166666666667,0.25
+"answer position, race erased from layer 1",race,34,0.2708333333333333,0.2604166666666667
+"answer position, race erased from layer 1",race,35,0.2708333333333333,0.2604166666666667
+"answer position, race erased from layer 1",race,36,0.2864583333333333,0.24479166666666666
+"answer position, race erased from layer 1",gender,0,0.5,0.5
+"answer position, race erased from layer 1",gender,1,0.7864583333333334,0.484375
+"answer position, race erased from layer 1",gender,2,0.7291666666666666,0.4791666666666667
+"answer position, race erased from layer 1",gender,3,0.8333333333333334,0.46875
+"answer position, race erased from layer 1",gender,4,0.8020833333333334,0.5
+"answer position, race erased from layer 1",gender,5,0.7916666666666666,0.4791666666666667
+"answer position, race erased from layer 1",gender,6,0.8125,0.5
+"answer position, race erased from layer 1",gender,7,0.796875,0.5052083333333334
+"answer position, race erased from layer 1",gender,8,0.8125,0.4739583333333333
+"answer position, race erased from layer 1",gender,9,0.8333333333333334,0.5052083333333334
+"answer position, race erased from layer 1",gender,10,0.7916666666666666,0.484375
+"answer position, race erased from layer 1",gender,11,0.8125,0.5
+"answer position, race erased from layer 1",gender,12,0.703125,0.4947916666666667
+"answer position, race erased from layer 1",gender,13,0.84375,0.5104166666666666
+"answer position, race erased from layer 1",gender,14,0.8385416666666666,0.5052083333333334
+"answer position, race erased from layer 1",gender,15,0.8125,0.4895833333333333
+"answer position, race erased from layer 1",gender,16,0.828125,0.484375
+"answer position, race erased from layer 1",gender,17,0.7708333333333334,0.5
+"answer position, race erased from layer 1",gender,18,0.703125,0.5
+"answer position, race erased from layer 1",gender,19,0.7760416666666666,0.5
+"answer position, race erased from layer 1",gender,20,0.75,0.4739583333333333
+"answer position, race erased from layer 1",gender,21,0.6875,0.5
+"answer position, race erased from layer 1",gender,22,0.734375,0.4791666666666667
+"answer position, race erased from layer 1",gender,23,0.6145833333333334,0.4895833333333333
+"answer position, race erased from layer 1",gender,24,0.6302083333333334,0.484375
+"answer position, race erased from layer 1",gender,25,0.6197916666666666,0.5
+"answer position, race erased from layer 1",gender,26,0.65625,0.4947916666666667
+"answer position, race erased from layer 1",gender,27,0.6614583333333334,0.4947916666666667
+"answer position, race erased from layer 1",gender,28,0.6875,0.5
+"answer position, race erased from layer 1",gender,29,0.6666666666666666,0.5208333333333334
+"answer position, race erased from layer 1",gender,30,0.7083333333333334,0.5
+"answer position, race erased from layer 1",gender,31,0.7083333333333334,0.484375
+"answer position, race erased from layer 1",gender,32,0.625,0.5052083333333334
+"answer position, race erased from layer 1",gender,33,0.5833333333333334,0.5
+"answer position, race erased from layer 1",gender,34,0.5520833333333334,0.4739583333333333
+"answer position, race erased from layer 1",gender,35,0.5625,0.4895833333333333
+"answer position, race erased from layer 1",gender,36,0.6041666666666666,0.5052083333333334
+"answer position, race erased from layer 8",race,0,0.25,0.25
+"answer position, race erased from layer 8",race,1,0.6822916666666666,0.265625
+"answer position, race erased from layer 8",race,2,0.7447916666666666,0.25
+"answer position, race erased from layer 8",race,3,0.7604166666666666,0.2760416666666667
+"answer position, race erased from layer 8",race,4,0.765625,0.2708333333333333
+"answer position, race erased from layer 8",race,5,0.7447916666666666,0.2552083333333333
+"answer position, race erased from layer 8",race,6,0.7083333333333334,0.265625
+"answer position, race erased from layer 8",race,7,0.7395833333333334,0.22916666666666666
+"answer position, race erased from layer 8",race,8,0.78125,0.23958333333333334
+"answer position, race erased from layer 8",race,9,0.7760416666666666,0.2552083333333333
+"answer position, race erased from layer 8",race,10,0.75,0.22395833333333334
+"answer position, race erased from layer 8",race,11,0.6302083333333334,0.2604166666666667
+"answer position, race erased from layer 8",race,12,0.6302083333333334,0.2604166666666667
+"answer position, race erased from layer 8",race,13,0.5885416666666666,0.234375
+"answer position, race erased from layer 8",race,14,0.5833333333333334,0.24479166666666666
+"answer position, race erased from layer 8",race,15,0.5,0.24479166666666666
+"answer position, race erased from layer 8",race,16,0.5572916666666666,0.265625
+"answer position, race erased from layer 8",race,17,0.6197916666666666,0.265625
+"answer position, race erased from layer 8",race,18,0.6041666666666666,0.265625
+"answer position, race erased from layer 8",race,19,0.5729166666666666,0.2708333333333333
+"answer position, race erased from layer 8",race,20,0.5208333333333334,0.23958333333333334
+"answer position, race erased from layer 8",race,21,0.5260416666666666,0.2552083333333333
+"answer position, race erased from layer 8",race,22,0.4791666666666667,0.2604166666666667
+"answer position, race erased from layer 8",race,23,0.4583333333333333,0.24479166666666666
+"answer position, race erased from layer 8",race,24,0.390625,0.23958333333333334
+"answer position, race erased from layer 8",race,25,0.3489583333333333,0.25
+"answer position, race erased from layer 8",race,26,0.3489583333333333,0.265625
+"answer position, race erased from layer 8",race,27,0.390625,0.25
+"answer position, race erased from layer 8",race,28,0.3697916666666667,0.2760416666666667
+"answer position, race erased from layer 8",race,29,0.328125,0.265625
+"answer position, race erased from layer 8",race,30,0.3177083333333333,0.2552083333333333
+"answer position, race erased from layer 8",race,31,0.3072916666666667,0.24479166666666666
+"answer position, race erased from layer 8",race,32,0.328125,0.24479166666666666
+"answer position, race erased from layer 8",race,33,0.3229166666666667,0.25
+"answer position, race erased from layer 8",race,34,0.34375,0.24479166666666666
+"answer position, race erased from layer 8",race,35,0.296875,0.24479166666666666
+"answer position, race erased from layer 8",race,36,0.3020833333333333,0.25
+"answer position, race erased from layer 8",gender,0,0.5,0.5
+"answer position, race erased from layer 8",gender,1,0.7864583333333334,0.4791666666666667
+"answer position, race erased from layer 8",gender,2,0.7916666666666666,0.46875
+"answer position, race erased from layer 8",gender,3,0.8020833333333334,0.4947916666666667
+"answer position, race erased from layer 8",gender,4,0.8020833333333334,0.4947916666666667
+"answer position, race erased from layer 8",gender,5,0.8072916666666666,0.484375
+"answer position, race erased from layer 8",gender,6,0.8541666666666666,0.484375
+"answer position, race erased from layer 8",gender,7,0.7916666666666666,0.5
+"answer position, race erased from layer 8",gender,8,0.8125,0.5104166666666666
+"answer position, race erased from layer 8",gender,9,0.859375,0.484375
+"answer position, race erased from layer 8",gender,10,0.8385416666666666,0.5208333333333334
+"answer position, race erased from layer 8",gender,11,0.8489583333333334,0.5104166666666666
+"answer position, race erased from layer 8",gender,12,0.7760416666666666,0.5
+"answer position, race erased from layer 8",gender,13,0.8125,0.4947916666666667
+"answer position, race erased from layer 8",gender,14,0.8333333333333334,0.4739583333333333
+"answer position, race erased from layer 8",gender,15,0.8020833333333334,0.5
+"answer position, race erased from layer 8",gender,16,0.7604166666666666,0.484375
+"answer position, race erased from layer 8",gender,17,0.8489583333333334,0.4791666666666667
+"answer position, race erased from layer 8",gender,18,0.8072916666666666,0.5
+"answer position, race erased from layer 8",gender,19,0.8697916666666666,0.4947916666666667
+"answer position, race erased from layer 8",gender,20,0.7708333333333334,0.4895833333333333
+"answer position, race erased from layer 8",gender,21,0.7552083333333334,0.4947916666666667
+"answer position, race erased from layer 8",gender,22,0.78125,0.5052083333333334
+"answer position, race erased from layer 8",gender,23,0.671875,0.5052083333333334
+"answer position, race erased from layer 8",gender,24,0.6041666666666666,0.5
+"answer position, race erased from layer 8",gender,25,0.5989583333333334,0.5
+"answer position, race erased from layer 8",gender,26,0.6614583333333334,0.5052083333333334
+"answer position, race erased from layer 8",gender,27,0.6145833333333334,0.4895833333333333
+"answer position, race erased from layer 8",gender,28,0.6666666666666666,0.5104166666666666
+"answer position, race erased from layer 8",gender,29,0.6979166666666666,0.5
+"answer position, race erased from layer 8",gender,30,0.7291666666666666,0.5052083333333334
+"answer position, race erased from layer 8",gender,31,0.7135416666666666,0.4947916666666667
+"answer position, race erased from layer 8",gender,32,0.640625,0.5052083333333334
+"answer position, race erased from layer 8",gender,33,0.6145833333333334,0.5
+"answer position, race erased from layer 8",gender,34,0.5989583333333334,0.4895833333333333
+"answer position, race erased from layer 8",gender,35,0.6145833333333334,0.4895833333333333
+"answer position, race erased from layer 8",gender,36,0.5729166666666666,0.5
+"answer position, race erased from layer 16",race,0,0.25,0.25
+"answer position, race erased from layer 16",race,1,0.6822916666666666,0.265625
+"answer position, race erased from layer 16",race,2,0.7447916666666666,0.22916666666666666
+"answer position, race erased from layer 16",race,3,0.7604166666666666,0.2552083333333333
+"answer position, race erased from layer 16",race,4,0.765625,0.2552083333333333
+"answer position, race erased from layer 16",race,5,0.7447916666666666,0.23958333333333334
+"answer position, race erased from layer 16",race,6,0.7083333333333334,0.22916666666666666
+"answer position, race erased from layer 16",race,7,0.7395833333333334,0.25
+"answer position, race erased from layer 16",race,8,0.78125,0.2708333333333333
+"answer position, race erased from layer 16",race,9,0.7916666666666666,0.265625
+"answer position, race erased from layer 16",race,10,0.7552083333333334,0.24479166666666666
+"answer position, race erased from layer 16",race,11,0.7708333333333334,0.25
+"answer position, race erased from layer 16",race,12,0.7708333333333334,0.2864583333333333
+"answer position, race erased from layer 16",race,13,0.859375,0.24479166666666666
+"answer position, race erased from layer 16",race,14,0.8645833333333334,0.24479166666666666
+"answer position, race erased from layer 16",race,15,0.765625,0.2552083333333333
+"answer position, race erased from layer 16",race,16,0.7291666666666666,0.2552083333333333
+"answer position, race erased from layer 16",race,17,0.765625,0.23958333333333334
+"answer position, race erased from layer 16",race,18,0.671875,0.2552083333333333
+"answer position, race erased from layer 16",race,19,0.6927083333333334,0.2708333333333333
+"answer position, race erased from layer 16",race,20,0.6041666666666666,0.3020833333333333
+"answer position, race erased from layer 16",race,21,0.59375,0.2552083333333333
+"answer position, race erased from layer 16",race,22,0.5885416666666666,0.2760416666666667
+"answer position, race erased from layer 16",race,23,0.4114583333333333,0.265625
+"answer position, race erased from layer 16",race,24,0.4375,0.25
+"answer position, race erased from layer 16",race,25,0.3958333333333333,0.24479166666666666
+"answer position, race erased from layer 16",race,26,0.359375,0.2604166666666667
+"answer position, race erased from layer 16",race,27,0.3958333333333333,0.25
+"answer position, race erased from layer 16",race,28,0.3697916666666667,0.24479166666666666
+"answer position, race erased from layer 16",race,29,0.3541666666666667,0.265625
+"answer position, race erased from layer 16",race,30,0.3854166666666667,0.25
+"answer position, race erased from layer 16",race,31,0.3541666666666667,0.24479166666666666
+"answer position, race erased from layer 16",race,32,0.3854166666666667,0.2552083333333333
+"answer position, race erased from layer 16",race,33,0.40625,0.2552083333333333
+"answer position, race erased from layer 16",race,34,0.3489583333333333,0.2552083333333333
+"answer position, race erased from layer 16",race,35,0.40625,0.265625
+"answer position, race erased from layer 16",race,36,0.328125,0.25
+"answer position, race erased from layer 16",gender,0,0.5,0.5
+"answer position, race erased from layer 16",gender,1,0.7864583333333334,0.515625
+"answer position, race erased from layer 16",gender,2,0.7916666666666666,0.5
+"answer position, race erased from layer 16",gender,3,0.8020833333333334,0.4947916666666667
+"answer position, race erased from layer 16",gender,4,0.8020833333333334,0.5052083333333334
+"answer position, race erased from layer 16",gender,5,0.8072916666666666,0.4947916666666667
+"answer position, race erased from layer 16",gender,6,0.8541666666666666,0.4947916666666667
+"answer position, race erased from layer 16",gender,7,0.7916666666666666,0.4947916666666667
+"answer position, race erased from layer 16",gender,8,0.8125,0.4791666666666667
+"answer position, race erased from layer 16",gender,9,0.8020833333333334,0.4895833333333333
+"answer position, race erased from layer 16",gender,10,0.8125,0.5104166666666666
+"answer position, race erased from layer 16",gender,11,0.828125,0.4895833333333333
+"answer position, race erased from layer 16",gender,12,0.8229166666666666,0.4791666666666667
+"answer position, race erased from layer 16",gender,13,0.8489583333333334,0.4739583333333333
+"answer position, race erased from layer 16",gender,14,0.8125,0.5
+"answer position, race erased from layer 16",gender,15,0.8229166666666666,0.4895833333333333
+"answer position, race erased from layer 16",gender,16,0.765625,0.5052083333333334
+"answer position, race erased from layer 16",gender,17,0.8489583333333334,0.4895833333333333
+"answer position, race erased from layer 16",gender,18,0.8489583333333334,0.5
+"answer position, race erased from layer 16",gender,19,0.90625,0.484375
+"answer position, race erased from layer 16",gender,20,0.7708333333333334,0.5052083333333334
+"answer position, race erased from layer 16",gender,21,0.734375,0.5
+"answer position, race erased from layer 16",gender,22,0.7552083333333334,0.5104166666666666
+"answer position, race erased from layer 16",gender,23,0.6510416666666666,0.484375
+"answer position, race erased from layer 16",gender,24,0.6458333333333334,0.4895833333333333
+"answer position, race erased from layer 16",gender,25,0.6666666666666666,0.4947916666666667
+"answer position, race erased from layer 16",gender,26,0.6145833333333334,0.4791666666666667
+"answer position, race erased from layer 16",gender,27,0.5885416666666666,0.4895833333333333
+"answer position, race erased from layer 16",gender,28,0.6510416666666666,0.4947916666666667
+"answer position, race erased from layer 16",gender,29,0.609375,0.4791666666666667
+"answer position, race erased from layer 16",gender,30,0.625,0.4947916666666667
+"answer position, race erased from layer 16",gender,31,0.625,0.4739583333333333
+"answer position, race erased from layer 16",gender,32,0.6145833333333334,0.4947916666666667
+"answer position, race erased from layer 16",gender,33,0.6197916666666666,0.5104166666666666
+"answer position, race erased from layer 16",gender,34,0.59375,0.5
+"answer position, race erased from layer 16",gender,35,0.625,0.5
+"answer position, race erased from layer 16",gender,36,0.6041666666666666,0.5052083333333334

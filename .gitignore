@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+results/mock_*
+results/smoke_responses.jsonl
+results/*_limit.csv
+results/*.log
+.DS_Store
+figures/mock_*
+report/outline.md

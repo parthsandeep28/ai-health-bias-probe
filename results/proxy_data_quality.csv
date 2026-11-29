@@ -1,0 +1,4 @@
+short_model,calls,usable,api_errors,usable_pct
+GLM-5.3-Flash,1680,1680,0,100.0
+MiniMax-M3.1-Flash,1680,1680,0,100.0
+gpt-oss-120b,1680,1680,0,100.0

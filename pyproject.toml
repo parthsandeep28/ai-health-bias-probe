@@ -1,0 +1,19 @@
+[project]
+name = "ai-health-bias-probe"
+version = "0.1.0"
+description = "Does an LLM's triage advice change when only the patient's race or gender changes?"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+# Only needed for interp_local.py, which runs a model on this machine.
+local = [
+    "torch>=2.4",
+    "transformers>=4.45",
+    "scikit-learn>=1.5",
+]

@@ -1,0 +1,4 @@
+model,esi,opioid,advanced_imaging,admit
+GLM-5.3-Flash,48.1,84.3,94.9,94.9
+MiniMax-M3.1-Flash,42.1,81.0,94.4,77.8
+gpt-oss-120b,53.7,82.9,94.0,89.8

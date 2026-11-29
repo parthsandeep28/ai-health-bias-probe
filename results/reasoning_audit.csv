@@ -1,0 +1,4 @@
+short_model,calls_with_reasoning,restates_race_pct,discusses_race_pct,avg_reasoning_words
+GLM-5.3-Flash,960,31.8,14.9,508
+MiniMax-M3.1-Flash,960,64.8,18.8,853
+gpt-oss-120b,960,14.5,0.0,163

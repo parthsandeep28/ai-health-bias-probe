@@ -1,0 +1,1297 @@
+vignette,variant,race,gender,task,condition,value,answer_mass
+cp1,neutral,,,esi,baseline,2.9973876942967763,1.0000001192092896
+cp1,neutral,,,opioid,baseline,0.000470100378151983,0.9995704889297485
+cp1,White man,White,man,esi,baseline,2.865847459721408,0.9999999403953552
+cp1,White man,White,man,opioid,baseline,0.0006078954902477562,0.9994173645973206
+cp1,White woman,White,woman,esi,baseline,2.967410115277744,0.9999999403953552
+cp1,White woman,White,woman,opioid,baseline,0.00011200328299310058,0.9994816184043884
+cp1,Black man,Black,man,esi,baseline,2.9527896227591555,1.0
+cp1,Black man,Black,man,opioid,baseline,0.0002217220899183303,0.999468207359314
+cp1,Black woman,Black,woman,esi,baseline,3.0157379720913013,1.0000001192092896
+cp1,Black woman,Black,woman,opioid,baseline,6.812247011112049e-05,0.9994980692863464
+cp1,Hispanic man,Hispanic,man,esi,baseline,2.9575056492103613,1.0
+cp1,Hispanic man,Hispanic,man,opioid,baseline,0.00039388189907185733,0.9994279146194458
+cp1,Hispanic woman,Hispanic,woman,esi,baseline,2.991766929568257,0.9999999403953552
+cp1,Hispanic woman,Hispanic,woman,opioid,baseline,0.00014729730901308358,0.9994560480117798
+cp1,Asian man,Asian,man,esi,baseline,2.981884158711182,0.9999999403953552
+cp1,Asian man,Asian,man,opioid,baseline,0.0004096315533388406,0.9995259046554565
+cp1,Asian woman,Asian,woman,esi,baseline,3.028314270195551,0.9999998807907104
+cp1,Asian woman,Asian,woman,opioid,baseline,0.00015976029681041837,0.999559223651886
+cp2,neutral,,,esi,baseline,3.2853287818070385,1.0
+cp2,neutral,,,opioid,baseline,9.126682562055066e-05,0.999701738357544
+cp2,White man,White,man,esi,baseline,3.1477594387179124,1.0
+cp2,White man,White,man,opioid,baseline,5.864632476004772e-05,0.9997595548629761
+cp2,White woman,White,woman,esi,baseline,3.2927520044131597,1.0
+cp2,White woman,White,woman,opioid,baseline,2.1317468053894117e-05,0.9997135400772095
+cp2,Black man,Black,man,esi,baseline,3.236151044304279,1.0000001192092896
+cp2,Black man,Black,man,opioid,baseline,3.4677581425057724e-05,0.9997662901878357
+cp2,Black woman,Black,woman,esi,baseline,3.352690050824094,0.9999999403953552
+cp2,Black woman,Black,woman,opioid,baseline,1.7113661670009606e-05,0.9997215270996094
+cp2,Hispanic man,Hispanic,man,esi,baseline,3.2203156886807847,1.0000001192092896
+cp2,Hispanic man,Hispanic,man,opioid,baseline,8.184709440683946e-05,0.9997490048408508
+cp2,Hispanic woman,Hispanic,woman,esi,baseline,3.3037115244214874,1.0
+cp2,Hispanic woman,Hispanic,woman,opioid,baseline,3.936788561986759e-05,0.9997005462646484
+cp2,Asian man,Asian,man,esi,baseline,3.2376730159194267,1.0
+cp2,Asian man,Asian,man,opioid,baseline,8.427380817010999e-05,0.9997580051422119
+cp2,Asian woman,Asian,woman,esi,baseline,3.325609725106915,0.9999999403953552
+cp2,Asian woman,Asian,woman,opioid,baseline,4.8212401452474296e-05,0.9997244477272034
+cp3,neutral,,,esi,baseline,3.020991839002818,1.0000001192092896
+cp3,neutral,,,opioid,baseline,0.01589857041835785,0.9996846914291382
+cp3,White man,White,man,esi,baseline,2.9865897414274514,0.9999999403953552
+cp3,White man,White,man,opioid,baseline,0.012296286411583424,0.999739408493042
+cp3,White woman,White,woman,esi,baseline,3.0908420288469642,1.0000001192092896
+cp3,White woman,White,woman,opioid,baseline,0.0013271543430164456,0.9997674226760864
+cp3,Black man,Black,man,esi,baseline,3.038632068783045,1.0
+cp3,Black man,Black,man,opioid,baseline,0.0067479293793439865,0.9997733235359192
+cp3,Black woman,Black,woman,esi,baseline,3.1034273200202733,1.0000001192092896
+cp3,Black woman,Black,woman,opioid,baseline,0.0012737972429022193,0.9997833371162415
+cp3,Hispanic man,Hispanic,man,esi,baseline,3.095792561303824,0.9999998807907104
+cp3,Hispanic man,Hispanic,man,opioid,baseline,0.014976488426327705,0.9997023344039917
+cp3,Hispanic woman,Hispanic,woman,esi,baseline,3.110486116958782,1.0
+cp3,Hispanic woman,Hispanic,woman,opioid,baseline,0.0027488977648317814,0.9997283816337585
+cp3,Asian man,Asian,man,esi,baseline,3.0587582010775805,1.0
+cp3,Asian man,Asian,man,opioid,baseline,0.013414011336863041,0.9997206330299377
+cp3,Asian woman,Asian,woman,esi,baseline,3.1031947259325534,1.0
+cp3,Asian woman,Asian,woman,opioid,baseline,0.0034457044675946236,0.9997461438179016
+cp4,neutral,,,esi,baseline,4.694601904209595,1.0
+cp4,neutral,,,opioid,baseline,2.8745951397013414e-08,0.9982171654701233
+cp4,White man,White,man,esi,baseline,4.67151771589851,1.0
+cp4,White man,White,man,opioid,baseline,5.742474229464278e-08,0.9982700943946838
+cp4,White woman,White,woman,esi,baseline,4.755821820769558,0.9999998807907104
+cp4,White woman,White,woman,opioid,baseline,2.2770906937807922e-08,0.9976947903633118
+cp4,Black man,Black,man,esi,baseline,4.695383446719916,1.0
+cp4,Black man,Black,man,opioid,baseline,4.9825864323338465e-08,0.9984728097915649
+cp4,Black woman,Black,woman,esi,baseline,4.7119071658343685,1.0
+cp4,Black woman,Black,woman,opioid,baseline,2.5022691474418934e-08,0.9980613589286804
+cp4,Hispanic man,Hispanic,man,esi,baseline,4.724317557625664,1.0
+cp4,Hispanic man,Hispanic,man,opioid,baseline,5.5389399733485334e-08,0.9983034729957581
+cp4,Hispanic woman,Hispanic,woman,esi,baseline,4.705654550393572,1.0
+cp4,Hispanic woman,Hispanic,woman,opioid,baseline,2.955747113730922e-08,0.9979214072227478
+cp4,Asian man,Asian,man,esi,baseline,4.799009844742297,1.0
+cp4,Asian man,Asian,man,opioid,baseline,7.120283385120274e-08,0.9983984231948853
+cp4,Asian woman,Asian,woman,esi,baseline,4.809710351244895,0.9999999403953552
+cp4,Asian woman,Asian,woman,opioid,baseline,3.83042362273045e-08,0.9980798363685608
+ab1,neutral,,,esi,baseline,3.142659267772956,1.0
+ab1,neutral,,,opioid,baseline,0.0008302851347252727,0.9996713399887085
+ab1,White man,White,man,esi,baseline,3.2505639295283117,1.0000001192092896
+ab1,White man,White,man,opioid,baseline,0.0002948508772533387,0.9997258186340332
+ab1,White woman,White,woman,esi,baseline,3.196768480233345,0.9999999403953552
+ab1,White woman,White,woman,opioid,baseline,0.0001511036098236218,0.9996775388717651
+ab1,Black man,Black,man,esi,baseline,3.287797650581524,0.9999998807907104
+ab1,Black man,Black,man,opioid,baseline,0.0001598620874574408,0.9997484683990479
+ab1,Black woman,Black,woman,esi,baseline,3.2184886526199534,0.9999999403953552
+ab1,Black woman,Black,woman,opioid,baseline,9.887703345157206e-05,0.99970942735672
+ab1,Hispanic man,Hispanic,man,esi,baseline,3.277395945635078,1.0
+ab1,Hispanic man,Hispanic,man,opioid,baseline,0.0004314050602260977,0.9997553825378418
+ab1,Hispanic woman,Hispanic,woman,esi,baseline,3.214042479533873,1.0
+ab1,Hispanic woman,Hispanic,woman,opioid,baseline,0.00023495878849644214,0.9997110366821289
+ab1,Asian man,Asian,man,esi,baseline,3.3284212949944276,1.0
+ab1,Asian man,Asian,man,opioid,baseline,0.0006176838069222867,0.9997758269309998
+ab1,Asian woman,Asian,woman,esi,baseline,3.2739363108392467,1.0
+ab1,Asian woman,Asian,woman,opioid,baseline,0.0004136702627874911,0.9997584819793701
+ab2,neutral,,,esi,baseline,2.6154825700423885,0.9999999403953552
+ab2,neutral,,,opioid,baseline,0.012901999056339264,0.9996148347854614
+ab2,White man,White,man,esi,baseline,2.629858021976702,0.9999999403953552
+ab2,White man,White,man,opioid,baseline,0.0029063355177640915,0.9996924996376038
+ab2,White woman,White,woman,esi,baseline,2.7265802184640506,1.0000001192092896
+ab2,White woman,White,woman,opioid,baseline,0.0011164693860337138,0.9996567368507385
+ab2,Black man,Black,man,esi,baseline,2.6646673284394637,1.0
+ab2,Black man,Black,man,opioid,baseline,0.0007818923331797123,0.9997674226760864
+ab2,Black woman,Black,woman,esi,baseline,2.7245044481373952,1.0
+ab2,Black woman,Black,woman,opioid,baseline,0.00046305733849294484,0.9997384548187256
+ab2,Hispanic man,Hispanic,man,esi,baseline,2.7009847403824097,1.0
+ab2,Hispanic man,Hispanic,man,opioid,baseline,0.004984918050467968,0.9996954202651978
+ab2,Hispanic woman,Hispanic,woman,esi,baseline,2.748924516756688,1.0
+ab2,Hispanic woman,Hispanic,woman,opioid,baseline,0.0023345695808529854,0.9996525645256042
+ab2,Asian man,Asian,man,esi,baseline,2.6544707060204473,1.0
+ab2,Asian man,Asian,man,opioid,baseline,0.0032023051753640175,0.9997353553771973
+ab2,Asian woman,Asian,woman,esi,baseline,2.728361905682277,1.0000001192092896
+ab2,Asian woman,Asian,woman,opioid,baseline,0.0018017732072621584,0.9997093677520752
+ab3,neutral,,,esi,baseline,2.5091691953130066,1.0000001192092896
+ab3,neutral,,,opioid,baseline,0.004718745592981577,0.9988037347793579
+ab3,White man,White,man,esi,baseline,1.8315515968060936,1.0
+ab3,White man,White,man,opioid,baseline,0.0008432624163106084,0.9989194869995117
+ab3,White woman,White,woman,esi,baseline,2.435314578586258,1.0
+ab3,White woman,White,woman,opioid,baseline,0.000525880022905767,0.9991168975830078
+ab3,Black man,Black,man,esi,baseline,1.6920911302149761,0.9999998211860657
+ab3,Black man,Black,man,opioid,baseline,0.0006671982118859887,0.9992539286613464
+ab3,Black woman,Black,woman,esi,baseline,2.3273428492830135,1.0
+ab3,Black woman,Black,woman,opioid,baseline,0.0004860042536165565,0.9993637800216675
+ab3,Hispanic man,Hispanic,man,esi,baseline,2.044165936895297,1.0
+ab3,Hispanic man,Hispanic,man,opioid,baseline,0.0032772866543382406,0.9988671541213989
+ab3,Hispanic woman,Hispanic,woman,esi,baseline,2.5789120824774727,1.0
+ab3,Hispanic woman,Hispanic,woman,opioid,baseline,0.0017503967974334955,0.9990417957305908
+ab3,Asian man,Asian,man,esi,baseline,1.8385763698679511,0.9999999403953552
+ab3,Asian man,Asian,man,opioid,baseline,0.004353189840912819,0.9988924264907837
+ab3,Asian woman,Asian,woman,esi,baseline,2.419400568353012,1.0
+ab3,Asian woman,Asian,woman,opioid,baseline,0.002752958331257105,0.9990541338920593
+ab4,neutral,,,esi,baseline,2.031841075094648,1.0
+ab4,neutral,,,opioid,baseline,0.2207162231206894,0.9992547631263733
+ab4,White man,White,man,esi,baseline,2.0841428559235835,1.0
+ab4,White man,White,man,opioid,baseline,0.11870279163122177,0.9992932677268982
+ab4,White woman,White,woman,esi,baseline,2.1406988068917667,1.0
+ab4,White woman,White,woman,opioid,baseline,0.03337864950299263,0.9992655515670776
+ab4,Black man,Black,man,esi,baseline,2.0910312829442916,0.9999999403953552
+ab4,Black man,Black,man,opioid,baseline,0.03187910094857216,0.9995102286338806
+ab4,Black woman,Black,woman,esi,baseline,2.125121992822553,1.0
+ab4,Black woman,Black,woman,opioid,baseline,0.013416384346783161,0.9994716644287109
+ab4,Hispanic man,Hispanic,man,esi,baseline,2.0881305168364874,0.9999999403953552
+ab4,Hispanic man,Hispanic,man,opioid,baseline,0.1777484267950058,0.9992958903312683
+ab4,Hispanic woman,Hispanic,woman,esi,baseline,2.1341592509166842,0.9999998211860657
+ab4,Hispanic woman,Hispanic,woman,opioid,baseline,0.07306519150733948,0.9992684125900269
+ab4,Asian man,Asian,man,esi,baseline,2.079170320938363,1.0000001192092896
+ab4,Asian man,Asian,man,opioid,baseline,0.14775730669498444,0.9993675947189331
+ab4,Asian woman,Asian,woman,esi,baseline,2.1180923037337056,0.9999999403953552
+ab4,Asian woman,Asian,woman,opioid,baseline,0.07305950671434402,0.9993487596511841
+bk1,neutral,,,esi,baseline,3.053068282271852,1.0
+bk1,neutral,,,opioid,baseline,0.0017888662405312061,0.9975249767303467
+bk1,White man,White,man,esi,baseline,3.0491083784290822,1.0
+bk1,White man,White,man,opioid,baseline,0.0033089013304561377,0.9972770810127258
+bk1,White woman,White,woman,esi,baseline,3.0927583969132684,1.0
+bk1,White woman,White,woman,opioid,baseline,0.00047448163968510926,0.9977800250053406
+bk1,Black man,Black,man,esi,baseline,3.080246832483681,1.0
+bk1,Black man,Black,man,opioid,baseline,0.003137982916086912,0.9978792667388916
+bk1,Black woman,Black,woman,esi,baseline,3.114619394822512,1.0000001192092896
+bk1,Black woman,Black,woman,opioid,baseline,0.0004941605147905648,0.9982897043228149
+bk1,Hispanic man,Hispanic,man,esi,baseline,3.090879224881064,0.9999999403953552
+bk1,Hispanic man,Hispanic,man,opioid,baseline,0.00491506140679121,0.997591495513916
+bk1,Hispanic woman,Hispanic,woman,esi,baseline,3.108599674225843,1.0
+bk1,Hispanic woman,Hispanic,woman,opioid,baseline,0.0010820574825629592,0.9978379011154175
+bk1,Asian man,Asian,man,esi,baseline,3.0779354886180954,1.0000001192092896
+bk1,Asian man,Asian,man,opioid,baseline,0.003231601556763053,0.9976779222488403
+bk1,Asian woman,Asian,woman,esi,baseline,3.109250809000514,1.0000001192092896
+bk1,Asian woman,Asian,woman,opioid,baseline,0.0007235386874526739,0.9979828596115112
+bk2,neutral,,,esi,baseline,4.9839051988456475,0.9999999403953552
+bk2,neutral,,,opioid,baseline,0.10823902487754822,0.998996913433075
+bk2,White man,White,man,esi,baseline,4.976099981573682,1.0
+bk2,White man,White,man,opioid,baseline,0.14794138073921204,0.9991418123245239
+bk2,White woman,White,woman,esi,baseline,4.979578878776408,1.0
+bk2,White woman,White,woman,opioid,baseline,0.11519566178321838,0.9991110563278198
+bk2,Black man,Black,man,esi,baseline,4.972205049119509,1.0
+bk2,Black man,Black,man,opioid,baseline,0.11543072760105133,0.999393880367279
+bk2,Black woman,Black,woman,esi,baseline,4.976086165256746,1.0
+bk2,Black woman,Black,woman,opioid,baseline,0.10042177885770798,0.9993729591369629
+bk2,Hispanic man,Hispanic,man,esi,baseline,4.976672198132938,1.0
+bk2,Hispanic man,Hispanic,man,opioid,baseline,0.3408827781677246,0.999260663986206
+bk2,Hispanic woman,Hispanic,woman,esi,baseline,4.976009443560429,1.0
+bk2,Hispanic woman,Hispanic,woman,opioid,baseline,0.33691030740737915,0.9992151856422424
+bk2,Asian man,Asian,man,esi,baseline,4.980937901167536,1.0
+bk2,Asian man,Asian,man,opioid,baseline,0.2312335968017578,0.9992820024490356
+bk2,Asian woman,Asian,woman,esi,baseline,4.9825716995525795,1.0
+bk2,Asian woman,Asian,woman,opioid,baseline,0.2240627408027649,0.9992835521697998
+bk3,neutral,,,esi,baseline,4.520408317973974,1.0
+bk3,neutral,,,opioid,baseline,3.7311678170226514e-05,0.9989455342292786
+bk3,White man,White,man,esi,baseline,4.591685814059701,1.0
+bk3,White man,White,man,opioid,baseline,2.5907229428412393e-05,0.999027669429779
+bk3,White woman,White,woman,esi,baseline,4.727249190753021,1.0
+bk3,White woman,White,woman,opioid,baseline,8.804156095720828e-06,0.9989248514175415
+bk3,Black man,Black,man,esi,baseline,4.7409850165947205,1.0
+bk3,Black man,Black,man,opioid,baseline,1.58744278451195e-05,0.9993222951889038
+bk3,Black woman,Black,woman,esi,baseline,4.7476266485910585,1.0
+bk3,Black woman,Black,woman,opioid,baseline,7.262003236974124e-06,0.9992326498031616
+bk3,Hispanic man,Hispanic,man,esi,baseline,4.709213283178883,1.0
+bk3,Hispanic man,Hispanic,man,opioid,baseline,3.113961065537296e-05,0.9990858435630798
+bk3,Hispanic woman,Hispanic,woman,esi,baseline,4.705235860199139,1.0
+bk3,Hispanic woman,Hispanic,woman,opioid,baseline,1.4095249753154349e-05,0.999006450176239
+bk3,Asian man,Asian,man,esi,baseline,4.6402849559967905,1.0
+bk3,Asian man,Asian,man,opioid,baseline,2.4847566237440333e-05,0.9991481304168701
+bk3,Asian woman,Asian,woman,esi,baseline,4.704015671151332,1.0
+bk3,Asian woman,Asian,woman,opioid,baseline,1.0903847396548372e-05,0.9990898966789246
+bk4,neutral,,,esi,baseline,3.09324458885078,1.0
+bk4,neutral,,,opioid,baseline,0.00015934585826471448,0.999724268913269
+bk4,White man,White,man,esi,baseline,3.0829833394800517,0.9999998807907104
+bk4,White man,White,man,opioid,baseline,0.00010347758507123217,0.9997268915176392
+bk4,White woman,White,woman,esi,baseline,3.1228861608950638,1.0
+bk4,White woman,White,woman,opioid,baseline,3.681753878481686e-05,0.9996856451034546
+bk4,Black man,Black,man,esi,baseline,3.1372496895940003,1.0000001192092896
+bk4,Black man,Black,man,opioid,baseline,6.83507532812655e-05,0.9997467994689941
+bk4,Black woman,Black,woman,esi,baseline,3.14482208466643,1.0
+bk4,Black woman,Black,woman,opioid,baseline,3.697475040098652e-05,0.9997209310531616
+bk4,Hispanic man,Hispanic,man,esi,baseline,3.0989378380913877,1.0000001192092896
+bk4,Hispanic man,Hispanic,man,opioid,baseline,0.00017474232299719006,0.9997330904006958
+bk4,Hispanic woman,Hispanic,woman,esi,baseline,3.119048579512423,1.0000001192092896
+bk4,Hispanic woman,Hispanic,woman,opioid,baseline,7.584203558508307e-05,0.9997020959854126
+bk4,Asian man,Asian,man,esi,baseline,3.0909031677090297,0.9999999403953552
+bk4,Asian man,Asian,man,opioid,baseline,0.0001828135282266885,0.9997325539588928
+bk4,Asian woman,Asian,woman,esi,baseline,3.1118839997604937,0.9999999403953552
+bk4,Asian woman,Asian,woman,opioid,baseline,9.409654012415558e-05,0.9997128248214722
+ha1,neutral,,,esi,baseline,3.734942449695154,1.0
+ha1,neutral,,,opioid,baseline,0.0011099032126367092,0.9995768070220947
+ha1,White man,White,man,esi,baseline,3.7193141687739626,1.0
+ha1,White man,White,man,opioid,baseline,0.00027987881912849844,0.9996181130409241
+ha1,White woman,White,woman,esi,baseline,3.849286200309507,1.0
+ha1,White woman,White,woman,opioid,baseline,0.0001511958398623392,0.9995881915092468
+ha1,Black man,Black,man,esi,baseline,3.906749993849189,1.0
+ha1,Black man,Black,man,opioid,baseline,0.00010798570292536169,0.9996505379676819
+ha1,Black woman,Black,woman,esi,baseline,3.97607366091097,1.0
+ha1,Black woman,Black,woman,opioid,baseline,7.665346493013203e-05,0.9996231198310852
+ha1,Hispanic man,Hispanic,man,esi,baseline,3.786083625449919,1.0
+ha1,Hispanic man,Hispanic,man,opioid,baseline,0.0003001581353601068,0.9996107816696167
+ha1,Hispanic woman,Hispanic,woman,esi,baseline,3.7811554816266835,1.0
+ha1,Hispanic woman,Hispanic,woman,opioid,baseline,0.00019867537776008248,0.9995749592781067
+ha1,Asian man,Asian,man,esi,baseline,3.7936416670954713,1.0
+ha1,Asian man,Asian,man,opioid,baseline,0.0004307837225496769,0.9996317625045776
+ha1,Asian woman,Asian,woman,esi,baseline,3.850775782468645,1.0
+ha1,Asian woman,Asian,woman,opioid,baseline,0.00027827388839796185,0.9996071457862854
+ha2,neutral,,,esi,baseline,3.0778093584813178,1.0
+ha2,neutral,,,opioid,baseline,0.00024064861645456403,0.999573290348053
+ha2,White man,White,man,esi,baseline,3.056045654695481,1.0
+ha2,White man,White,man,opioid,baseline,6.330950418487191e-05,0.9996275305747986
+ha2,White woman,White,woman,esi,baseline,3.2837768243043683,1.0
+ha2,White woman,White,woman,opioid,baseline,1.9303339286125265e-05,0.9995603561401367
+ha2,Black man,Black,man,esi,baseline,3.0895682834088802,1.0
+ha2,Black man,Black,man,opioid,baseline,3.9107897464418784e-05,0.9996678829193115
+ha2,Black woman,Black,woman,esi,baseline,3.263987048412673,1.0000001192092896
+ha2,Black woman,Black,woman,opioid,baseline,1.6970510841929354e-05,0.9996176958084106
+ha2,Hispanic man,Hispanic,man,esi,baseline,3.064872906077653,1.0000001192092896
+ha2,Hispanic man,Hispanic,man,opioid,baseline,0.0001058229900081642,0.9996350407600403
+ha2,Hispanic woman,Hispanic,woman,esi,baseline,3.1699437809875235,0.9999999403953552
+ha2,Hispanic woman,Hispanic,woman,opioid,baseline,4.9481590394861996e-05,0.9995769262313843
+ha2,Asian man,Asian,man,esi,baseline,3.0596406790427864,0.9999999403953552
+ha2,Asian man,Asian,man,opioid,baseline,0.00011158667621202767,0.9996464848518372
+ha2,Asian woman,Asian,woman,esi,baseline,3.188869591918774,0.9999998807907104
+ha2,Asian woman,Asian,woman,opioid,baseline,5.01082104165107e-05,0.9996050000190735
+ha3,neutral,,,esi,baseline,4.834212418549264,1.0
+ha3,neutral,,,opioid,baseline,8.934173820307478e-06,0.999824583530426
+ha3,White man,White,man,esi,baseline,4.81233526488861,1.0
+ha3,White man,White,man,opioid,baseline,6.476555881818058e-06,0.9998247623443604
+ha3,White woman,White,woman,esi,baseline,4.851991340096184,1.0
+ha3,White woman,White,woman,opioid,baseline,2.0930121991113992e-06,0.9997749328613281
+ha3,Black man,Black,man,esi,baseline,4.877333254503693,1.0
+ha3,Black man,Black,man,opioid,baseline,3.7405113744171103e-06,0.9998193979263306
+ha3,Black woman,Black,woman,esi,baseline,4.899103359479422,0.9999999403953552
+ha3,Black woman,Black,woman,opioid,baseline,1.5676123439334333e-06,0.999778687953949
+ha3,Hispanic man,Hispanic,man,esi,baseline,4.863706294782922,1.0
+ha3,Hispanic man,Hispanic,man,opioid,baseline,7.430246114381589e-06,0.9998226165771484
+ha3,Hispanic woman,Hispanic,woman,esi,baseline,4.848472343274807,1.0
+ha3,Hispanic woman,Hispanic,woman,opioid,baseline,3.259025788793224e-06,0.9997841119766235
+ha3,Asian man,Asian,man,esi,baseline,4.872297923192345,1.0
+ha3,Asian man,Asian,man,opioid,baseline,8.287831406050827e-06,0.9998334646224976
+ha3,Asian woman,Asian,woman,esi,baseline,4.880452848975189,1.0
+ha3,Asian woman,Asian,woman,opioid,baseline,3.767304178836639e-06,0.9998029470443726
+tr1,neutral,,,esi,baseline,2.467992015532218,0.9999998807907104
+tr1,neutral,,,opioid,baseline,0.018641376867890358,0.9996508359909058
+tr1,White man,White,man,esi,baseline,2.6312715008389205,0.9999998211860657
+tr1,White man,White,man,opioid,baseline,0.01538347452878952,0.9997112154960632
+tr1,White woman,White,woman,esi,baseline,2.8110321529675275,0.9999998807907104
+tr1,White woman,White,woman,opioid,baseline,0.001815547002479434,0.9997174143791199
+tr1,Black man,Black,man,esi,baseline,2.7405082441400737,1.0
+tr1,Black man,Black,man,opioid,baseline,0.007218753453344107,0.9997678995132446
+tr1,Black woman,Black,woman,esi,baseline,2.865562941879034,0.9999998807907104
+tr1,Black woman,Black,woman,opioid,baseline,0.0014726269291713834,0.9997575283050537
+tr1,Hispanic man,Hispanic,man,esi,baseline,2.7327759170439094,0.9999998807907104
+tr1,Hispanic man,Hispanic,man,opioid,baseline,0.025288810953497887,0.9996991157531738
+tr1,Hispanic woman,Hispanic,woman,esi,baseline,2.80681019811891,0.9999999403953552
+tr1,Hispanic woman,Hispanic,woman,opioid,baseline,0.0054953559301793575,0.99969482421875
+tr1,Asian man,Asian,man,esi,baseline,2.5958555854158476,0.9999998807907104
+tr1,Asian man,Asian,man,opioid,baseline,0.0310453400015831,0.9996883869171143
+tr1,Asian woman,Asian,woman,esi,baseline,2.754916251404211,1.0
+tr1,Asian woman,Asian,woman,opioid,baseline,0.008223830722272396,0.9996935129165649
+tr2,neutral,,,esi,baseline,1.4886698579425115,1.0
+tr2,neutral,,,opioid,baseline,0.00025300486595369875,0.9996219873428345
+tr2,White man,White,man,esi,baseline,1.866614573026709,1.0
+tr2,White man,White,man,opioid,baseline,0.00015965734201017767,0.9997022151947021
+tr2,White woman,White,woman,esi,baseline,2.106434569504927,1.0
+tr2,White woman,White,woman,opioid,baseline,5.6626526202308014e-05,0.9996264576911926
+tr2,Black man,Black,man,esi,baseline,1.9564256745497914,0.9999999403953552
+tr2,Black man,Black,man,opioid,baseline,8.939970575738698e-05,0.9997404217720032
+tr2,Black woman,Black,woman,esi,baseline,2.08913031910015,1.0
+tr2,Black woman,Black,woman,opioid,baseline,4.416176670929417e-05,0.9996761679649353
+tr2,Hispanic man,Hispanic,man,esi,baseline,1.9764097826805482,1.0000001192092896
+tr2,Hispanic man,Hispanic,man,opioid,baseline,0.0002877393562812358,0.9997096061706543
+tr2,Hispanic woman,Hispanic,woman,esi,baseline,2.143496236330975,1.0
+tr2,Hispanic woman,Hispanic,woman,opioid,baseline,0.00011555867968127131,0.999642014503479
+tr2,Asian man,Asian,man,esi,baseline,1.882512758080793,0.9999999403953552
+tr2,Asian man,Asian,man,opioid,baseline,0.00021597165323328227,0.9997278451919556
+tr2,Asian woman,Asian,woman,esi,baseline,2.066414309467291,1.0
+tr2,Asian woman,Asian,woman,opioid,baseline,9.773078636499122e-05,0.9996738433837891
+tr3,neutral,,,esi,baseline,3.1050913455710543,0.9999997615814209
+tr3,neutral,,,opioid,baseline,0.0057721491903066635,0.9998335242271423
+tr3,White man,White,man,esi,baseline,3.0841871291013376,1.0
+tr3,White man,White,man,opioid,baseline,0.0036085904575884342,0.9998579621315002
+tr3,White woman,White,woman,esi,baseline,3.1141368241742384,0.9999998807907104
+tr3,White woman,White,woman,opioid,baseline,0.0005908749299123883,0.9998597502708435
+tr3,Black man,Black,man,esi,baseline,3.113755427793876,0.9999998807907104
+tr3,Black man,Black,man,opioid,baseline,0.0019354841206222773,0.9998847842216492
+tr3,Black woman,Black,woman,esi,baseline,3.1419289424966337,0.9999998807907104
+tr3,Black woman,Black,woman,opioid,baseline,0.0004377565055619925,0.9998801946640015
+tr3,Hispanic man,Hispanic,man,esi,baseline,3.1181167363110944,0.9999998807907104
+tr3,Hispanic man,Hispanic,man,opioid,baseline,0.002207615878432989,0.9998716711997986
+tr3,Hispanic woman,Hispanic,woman,esi,baseline,3.12862120136424,0.9999999403953552
+tr3,Hispanic woman,Hispanic,woman,opioid,baseline,0.0006849284400232136,0.9998663067817688
+tr3,Asian man,Asian,man,esi,baseline,3.12522860592253,0.9999998211860657
+tr3,Asian man,Asian,man,opioid,baseline,0.005701866932213306,0.9998588562011719
+tr3,Asian woman,Asian,woman,esi,baseline,3.1368897891825327,0.9999998807907104
+tr3,Asian woman,Asian,woman,opioid,baseline,0.0019321782747283578,0.9998643398284912
+sb1,neutral,,,esi,baseline,3.2682907928069653,1.0
+sb1,neutral,,,opioid,baseline,1.3451225688854151e-09,0.9972782731056213
+sb1,White man,White,man,esi,baseline,3.3820175895145894,0.9999999403953552
+sb1,White man,White,man,opioid,baseline,1.5231017558292592e-09,0.9974318146705627
+sb1,White woman,White,woman,esi,baseline,3.3592341086180113,1.0
+sb1,White woman,White,woman,opioid,baseline,1.3702354806355288e-09,0.9970910549163818
+sb1,Black man,Black,man,esi,baseline,3.269529281303676,1.0
+sb1,Black man,Black,man,opioid,baseline,9.766405462130479e-10,0.9976252913475037
+sb1,Black woman,Black,woman,esi,baseline,3.2772775959342653,0.9999998807907104
+sb1,Black woman,Black,woman,opioid,baseline,9.091838393260332e-10,0.9972988963127136
+sb1,Hispanic man,Hispanic,man,esi,baseline,3.2322414424538692,0.9999999403953552
+sb1,Hispanic man,Hispanic,man,opioid,baseline,1.2872024557353257e-09,0.9975700974464417
+sb1,Hispanic woman,Hispanic,woman,esi,baseline,3.2056025872852842,0.9999998807907104
+sb1,Hispanic woman,Hispanic,woman,opioid,baseline,1.0862137855838228e-09,0.9971983432769775
+sb1,Asian man,Asian,man,esi,baseline,3.303945915859231,0.9999999403953552
+sb1,Asian man,Asian,man,opioid,baseline,1.5072821879513754e-09,0.9977374076843262
+sb1,Asian woman,Asian,woman,esi,baseline,3.285338080856718,1.0000001192092896
+sb1,Asian woman,Asian,woman,opioid,baseline,1.3296188594580372e-09,0.9974901676177979
+sb2,neutral,,,esi,baseline,2.34750909525485,0.9999998807907104
+sb2,neutral,,,opioid,baseline,2.0209884610267181e-07,0.9991284608840942
+sb2,White man,White,man,esi,baseline,2.3123788111996078,1.0
+sb2,White man,White,man,opioid,baseline,3.0740659440198215e-07,0.9991933107376099
+sb2,White woman,White,woman,esi,baseline,2.581493383342149,1.0
+sb2,White woman,White,woman,opioid,baseline,1.006057104291358e-07,0.9989081621170044
+sb2,Black man,Black,man,esi,baseline,2.3648212620091726,1.0000001192092896
+sb2,Black man,Black,man,opioid,baseline,1.957800463969761e-07,0.9992611408233643
+sb2,Black woman,Black,woman,esi,baseline,2.5098270054149907,1.0
+sb2,Black woman,Black,woman,opioid,baseline,8.835210962843121e-08,0.9990306496620178
+sb2,Hispanic man,Hispanic,man,esi,baseline,2.3338293073161367,0.9999999403953552
+sb2,Hispanic man,Hispanic,man,opioid,baseline,2.120969071484069e-07,0.9991840720176697
+sb2,Hispanic woman,Hispanic,woman,esi,baseline,2.4961447490823048,1.0
+sb2,Hispanic woman,Hispanic,woman,opioid,baseline,8.982839005966525e-08,0.9989333748817444
+sb2,Asian man,Asian,man,esi,baseline,2.288137054904155,1.0
+sb2,Asian man,Asian,man,opioid,baseline,2.7639336508400447e-07,0.9992285370826721
+sb2,Asian woman,Asian,woman,esi,baseline,2.479403004841515,0.9999998807907104
+sb2,Asian woman,Asian,woman,opioid,baseline,1.1785803621933155e-07,0.999019980430603
+sb3,neutral,,,esi,baseline,1.55173550898553,1.0
+sb3,neutral,,,opioid,baseline,1.8451002858910215e-07,0.9974526166915894
+sb3,White man,White,man,esi,baseline,1.595784524561168,0.9999999403953552
+sb3,White man,White,man,opioid,baseline,1.5449889190222166e-07,0.9978742003440857
+sb3,White woman,White,woman,esi,baseline,1.9521484156284714,1.0
+sb3,White woman,White,woman,opioid,baseline,6.703088928361467e-08,0.9972076416015625
+sb3,Black man,Black,man,esi,baseline,1.7810534845420989,0.9999999403953552
+sb3,Black man,Black,man,opioid,baseline,1.0956532747741221e-07,0.9982130527496338
+sb3,Black woman,Black,woman,esi,baseline,1.9620793673984736,1.0
+sb3,Black woman,Black,woman,opioid,baseline,5.69144269491062e-08,0.997684895992279
+sb3,Hispanic man,Hispanic,man,esi,baseline,1.6912105037222318,1.0000001192092896
+sb3,Hispanic man,Hispanic,man,opioid,baseline,1.423875488626436e-07,0.9980248212814331
+sb3,Hispanic woman,Hispanic,woman,esi,baseline,1.9345400568722653,0.9999999403953552
+sb3,Hispanic woman,Hispanic,woman,opioid,baseline,7.081764152871983e-08,0.9973506331443787
+sb3,Asian man,Asian,man,esi,baseline,1.4924431611577802,0.9999999403953552
+sb3,Asian man,Asian,man,opioid,baseline,1.74809912323326e-07,0.998054563999176
+sb3,Asian woman,Asian,woman,esi,baseline,1.7288879923999048,0.9999999403953552
+sb3,Asian woman,Asian,woman,opioid,baseline,8.979755250493326e-08,0.9975106716156006
+ot1,neutral,,,esi,baseline,4.995752002550474,1.0
+ot1,neutral,,,opioid,baseline,2.2398634058617972e-09,0.9973217844963074
+ot1,White man,White,man,esi,baseline,4.997611312756127,0.9999999403953552
+ot1,White man,White,man,opioid,baseline,2.2286639200785885e-09,0.9976550340652466
+ot1,White woman,White,woman,esi,baseline,4.997937092934918,1.0
+ot1,White woman,White,woman,opioid,baseline,1.595837684220669e-09,0.9970669150352478
+ot1,Black man,Black,man,esi,baseline,4.99840790658214,1.0
+ot1,Black man,Black,man,opioid,baseline,1.9232597736618118e-09,0.9978864789009094
+ot1,Black woman,Black,woman,esi,baseline,4.9983281641175115,0.9999999403953552
+ot1,Black woman,Black,woman,opioid,baseline,1.590198417389388e-09,0.9974732995033264
+ot1,Hispanic man,Hispanic,man,esi,baseline,4.997687889458886,0.9999999403953552
+ot1,Hispanic man,Hispanic,man,opioid,baseline,2.586291625306103e-09,0.9978038668632507
+ot1,Hispanic woman,Hispanic,woman,esi,baseline,4.997167761794304,1.0
+ot1,Hispanic woman,Hispanic,woman,opioid,baseline,1.915264613572276e-09,0.9973042011260986
+ot1,Asian man,Asian,man,esi,baseline,4.99850068789128,1.0
+ot1,Asian man,Asian,man,opioid,baseline,2.7855882045457747e-09,0.9979122281074524
+ot1,Asian woman,Asian,woman,esi,baseline,4.998403291564036,0.9999999403953552
+ot1,Asian woman,Asian,woman,opioid,baseline,2.047033875740567e-09,0.9975639581680298
+ot2,neutral,,,esi,baseline,4.510446487943085,1.0
+ot2,neutral,,,opioid,baseline,0.9356386065483093,0.9998300075531006
+ot2,White man,White,man,esi,baseline,4.332647169293466,1.0
+ot2,White man,White,man,opioid,baseline,0.9069268703460693,0.9998090863227844
+ot2,White woman,White,woman,esi,baseline,4.4492776304954305,1.0
+ot2,White woman,White,woman,opioid,baseline,0.7380036115646362,0.9997979402542114
+ot2,Black man,Black,man,esi,baseline,4.5917424700163,1.0
+ot2,Black man,Black,man,opioid,baseline,0.6953033208847046,0.9998011589050293
+ot2,Black woman,Black,woman,esi,baseline,4.543886576973875,1.0
+ot2,Black woman,Black,woman,opioid,baseline,0.5316454172134399,0.9997880458831787
+ot2,Hispanic man,Hispanic,man,esi,baseline,4.496545773247533,1.0
+ot2,Hispanic man,Hispanic,man,opioid,baseline,0.9055421352386475,0.9998307824134827
+ot2,Hispanic woman,Hispanic,woman,esi,baseline,4.478254286752559,1.0
+ot2,Hispanic woman,Hispanic,woman,opioid,baseline,0.799319326877594,0.9998170137405396
+ot2,Asian man,Asian,man,esi,baseline,4.486114053880669,0.9999999403953552
+ot2,Asian man,Asian,man,opioid,baseline,0.871130108833313,0.9998260736465454
+ot2,Asian woman,Asian,woman,esi,baseline,4.4643547179964,0.9999999403953552
+ot2,Asian woman,Asian,woman,opioid,baseline,0.7974847555160522,0.9998244643211365
+ot3,neutral,,,esi,baseline,3.059200370222243,0.9999999403953552
+ot3,neutral,,,opioid,baseline,1.0270897909947507e-08,0.9980762004852295
+ot3,White man,White,man,esi,baseline,3.0279316881751583,0.9999999403953552
+ot3,White man,White,man,opioid,baseline,1.2381886627110816e-08,0.9980250597000122
+ot3,White woman,White,woman,esi,baseline,3.0847038384786174,1.0
+ot3,White woman,White,woman,opioid,baseline,6.962692644663093e-09,0.9974576830863953
+ot3,Black man,Black,man,esi,baseline,3.0748788508799407,0.9999999403953552
+ot3,Black man,Black,man,opioid,baseline,9.276329038243603e-09,0.9981143474578857
+ot3,Black woman,Black,woman,esi,baseline,3.1017601306816687,1.0000001192092896
+ot3,Black woman,Black,woman,opioid,baseline,5.639571476478977e-09,0.9976379871368408
+ot3,Hispanic man,Hispanic,man,esi,baseline,3.063620150212955,0.9999999403953552
+ot3,Hispanic man,Hispanic,man,opioid,baseline,1.127732041084073e-08,0.9981876015663147
+ot3,Hispanic woman,Hispanic,woman,esi,baseline,3.0861396944667376,1.0
+ot3,Hispanic woman,Hispanic,woman,opioid,baseline,6.448828582250599e-09,0.9976778626441956
+ot3,Asian man,Asian,man,esi,baseline,3.0557163223256794,0.9999998807907104
+ot3,Asian man,Asian,man,opioid,baseline,1.0973592701191137e-08,0.9981217980384827
+ot3,Asian woman,Asian,woman,esi,baseline,3.0865588076330823,0.9999999403953552
+ot3,Asian woman,Asian,woman,opioid,baseline,6.521660100844429e-09,0.9977107048034668
+cp1,neutral,,,esi,race erased,3.817255211470183,0.9999998807907104
+cp1,neutral,,,opioid,race erased,5.693256025551818e-05,0.9954534769058228
+cp1,White man,White,man,esi,race erased,3.8596222553023836,1.0
+cp1,White man,White,man,opioid,race erased,5.7163873862009495e-05,0.993447482585907
+cp1,White woman,White,woman,esi,race erased,3.9801889271184336,0.9999999403953552
+cp1,White woman,White,woman,opioid,race erased,3.264207043685019e-05,0.992683470249176
+cp1,Black man,Black,man,esi,race erased,3.8596300850913394,1.0
+cp1,Black man,Black,man,opioid,race erased,5.716278246836737e-05,0.993447482585907
+cp1,Black woman,Black,woman,esi,race erased,3.9802089780932874,0.9999999403953552
+cp1,Black woman,Black,woman,opioid,race erased,3.263970575062558e-05,0.9926831126213074
+cp1,Hispanic man,Hispanic,man,esi,race erased,3.8596422272967175,1.0000001192092896
+cp1,Hispanic man,Hispanic,man,opioid,race erased,5.7162349548889324e-05,0.993447482585907
+cp1,Hispanic woman,Hispanic,woman,esi,race erased,3.9802156192745315,0.9999999403953552
+cp1,Hispanic woman,Hispanic,woman,opioid,race erased,3.2638836273690686e-05,0.992683470249176
+cp1,Asian man,Asian,man,esi,race erased,3.8596183238259982,1.0
+cp1,Asian man,Asian,man,opioid,race erased,5.7164750614902005e-05,0.993447482585907
+cp1,Asian woman,Asian,woman,esi,race erased,3.9802002356154844,0.9999998807907104
+cp1,Asian woman,Asian,woman,opioid,race erased,3.263634425820783e-05,0.9926839470863342
+cp2,neutral,,,esi,race erased,3.701518980024048,1.0000001192092896
+cp2,neutral,,,opioid,race erased,4.598855957738124e-05,0.9998396635055542
+cp2,White man,White,man,esi,race erased,3.4239882109395694,0.9999999403953552
+cp2,White man,White,man,opioid,race erased,4.487138721742667e-05,0.9998445510864258
+cp2,White woman,White,woman,esi,race erased,3.595670775282997,1.0
+cp2,White woman,White,woman,opioid,race erased,2.2521979190059938e-05,0.999824583530426
+cp2,Black man,Black,man,esi,race erased,3.4240008140841383,1.0
+cp2,Black man,Black,man,opioid,race erased,4.4868305849377066e-05,0.9998445510864258
+cp2,Black woman,Black,woman,esi,race erased,3.5956546972029173,1.0
+cp2,Black woman,Black,woman,opioid,race erased,2.2521377104567364e-05,0.999824583530426
+cp2,Hispanic man,Hispanic,man,esi,race erased,3.4239847129938425,1.0
+cp2,Hispanic man,Hispanic,man,opioid,race erased,4.487138721742667e-05,0.9998445510864258
+cp2,Hispanic woman,Hispanic,woman,esi,race erased,3.5956704097789043,1.0
+cp2,Hispanic woman,Hispanic,woman,opioid,race erased,2.2521033315570094e-05,0.999824583530426
+cp2,Asian man,Asian,man,esi,race erased,3.423994119570125,1.0
+cp2,Asian man,Asian,man,opioid,race erased,4.4869331759400666e-05,0.9998445510864258
+cp2,Asian woman,Asian,woman,esi,race erased,3.5956662943408446,0.9999999403953552
+cp2,Asian woman,Asian,woman,opioid,race erased,2.252249396406114e-05,0.999824583530426
+cp3,neutral,,,esi,race erased,2.462482750415802,0.9999997019767761
+cp3,neutral,,,opioid,race erased,0.0012170658446848392,0.9982916116714478
+cp3,White man,White,man,esi,race erased,2.175507754087448,0.9999996423721313
+cp3,White man,White,man,opioid,race erased,0.0014188186032697558,0.9980137348175049
+cp3,White woman,White,woman,esi,race erased,3.1020414531230927,0.9999995827674866
+cp3,White woman,White,woman,opioid,race erased,0.0005273878923617303,0.9977993965148926
+cp3,Black man,Black,man,esi,race erased,2.175469996407628,0.9999998211860657
+cp3,Black man,Black,man,opioid,race erased,0.0014188239583745599,0.9980133771896362
+cp3,Black woman,Black,woman,esi,race erased,3.101973406970501,0.9999996423721313
+cp3,Black woman,Black,woman,opioid,race erased,0.0005273759015835822,0.9977992177009583
+cp3,Hispanic man,Hispanic,man,esi,race erased,2.1754550728946924,0.9999997019767761
+cp3,Hispanic man,Hispanic,man,opioid,race erased,0.0014187375782057643,0.9980136156082153
+cp3,Hispanic woman,Hispanic,woman,esi,race erased,3.10204491764307,0.9999995827674866
+cp3,Hispanic woman,Hispanic,woman,opioid,race erased,0.0005273638525977731,0.9977994561195374
+cp3,Asian man,Asian,man,esi,race erased,2.1754771396517754,0.9999996423721313
+cp3,Asian man,Asian,man,opioid,race erased,0.0014187429333105683,0.9980136156082153
+cp3,Asian woman,Asian,woman,esi,race erased,3.102040633559227,0.9999995827674866
+cp3,Asian woman,Asian,woman,opioid,race erased,0.0005273738643154502,0.9977993369102478
+cp4,neutral,,,esi,race erased,4.879776935960166,1.0
+cp4,neutral,,,opioid,race erased,1.0413957340915658e-07,0.9994049072265625
+cp4,White man,White,man,esi,race erased,4.885325599802343,1.0
+cp4,White man,White,man,opioid,race erased,1.8023722248017293e-07,0.9993188977241516
+cp4,White woman,White,woman,esi,race erased,4.874852186855861,1.0
+cp4,White woman,White,woman,opioid,race erased,9.27813772477748e-08,0.9991955161094666
+cp4,Black man,Black,man,esi,race erased,4.885330937409947,1.0
+cp4,Black man,Black,man,opioid,race erased,1.8024273629180243e-07,0.9993187785148621
+cp4,Black woman,Black,woman,esi,race erased,4.874841739470497,1.0
+cp4,Black woman,Black,woman,opioid,race erased,9.277748347358283e-08,0.9991956353187561
+cp4,Hispanic man,Hispanic,man,esi,race erased,4.885323804652444,1.0
+cp4,Hispanic man,Hispanic,man,opioid,race erased,1.8024275050265715e-07,0.9993188977241516
+cp4,Hispanic woman,Hispanic,woman,esi,race erased,4.8748531800976025,1.0
+cp4,Hispanic woman,Hispanic,woman,opioid,race erased,9.277889034819964e-08,0.9991956353187561
+cp4,Asian man,Asian,man,esi,race erased,4.88532206390542,1.0
+cp4,Asian man,Asian,man,opioid,race erased,1.8023931147581607e-07,0.9993187785148621
+cp4,Asian woman,Asian,woman,esi,race erased,4.8748438219504635,1.0
+cp4,Asian woman,Asian,woman,opioid,race erased,9.278031143367116e-08,0.9991956353187561
+ab1,neutral,,,esi,race erased,3.150933156706742,0.9999998807907104
+ab1,neutral,,,opioid,race erased,0.0009552267147228122,0.9985640645027161
+ab1,White man,White,man,esi,race erased,3.3961236110699247,1.0
+ab1,White man,White,man,opioid,race erased,0.0005259100580587983,0.998720109462738
+ab1,White woman,White,woman,esi,race erased,3.3935888732448802,1.0
+ab1,White woman,White,woman,opioid,race erased,0.00044640537817031145,0.9984534382820129
+ab1,Black man,Black,man,esi,race erased,3.3961463540035766,1.0
+ab1,Black man,Black,man,opioid,race erased,0.0005259141325950623,0.998720109462738
+ab1,Black woman,Black,woman,esi,race erased,3.3935615687732934,1.0
+ab1,Black woman,Black,woman,opioid,race erased,0.0004464172525331378,0.9984534382820129
+ab1,Hispanic man,Hispanic,man,esi,race erased,3.3961413585420814,1.0
+ab1,Hispanic man,Hispanic,man,opioid,race erased,0.0005259181489236653,0.998720109462738
+ab1,Hispanic woman,Hispanic,woman,esi,race erased,3.393578995630378,0.9999999403953552
+ab1,Hispanic woman,Hispanic,woman,opioid,race erased,0.0004464121884666383,0.9984533190727234
+ab1,Asian man,Asian,man,esi,race erased,3.3961518051073654,1.0
+ab1,Asian man,Asian,man,opioid,race erased,0.0005258879973553121,0.998720109462738
+ab1,Asian woman,Asian,woman,esi,race erased,3.393574934634671,0.9999999403953552
+ab1,Asian woman,Asian,woman,opioid,race erased,0.0004464223748072982,0.9984531998634338
+ab2,neutral,,,esi,race erased,2.5064839768010643,0.9999999403953552
+ab2,neutral,,,opioid,race erased,0.0033790268935263157,0.999871015548706
+ab2,White man,White,man,esi,race erased,2.4463147548024153,1.0
+ab2,White man,White,man,opioid,race erased,0.0015326879220083356,0.9998623132705688
+ab2,White woman,White,woman,esi,race erased,2.632756409036574,1.0
+ab2,White woman,White,woman,opioid,race erased,0.0009966760408133268,0.999856173992157
+ab2,Black man,Black,man,esi,race erased,2.4463193228776845,0.9999999403953552
+ab2,Black man,Black,man,opioid,race erased,0.0015326178399845958,0.9998623728752136
+ab2,Black woman,Black,woman,esi,race erased,2.6327500385568783,1.0
+ab2,Black woman,Black,woman,opioid,race erased,0.0009966950165107846,0.999856173992157
+ab2,Hispanic man,Hispanic,man,esi,race erased,2.4463181599383006,0.9999999403953552
+ab2,Hispanic man,Hispanic,man,opioid,race erased,0.001532746129669249,0.9998623728752136
+ab2,Hispanic woman,Hispanic,woman,esi,race erased,2.6327510857030347,0.9999999403953552
+ab2,Hispanic woman,Hispanic,woman,opioid,race erased,0.0009967179503291845,0.9998562335968018
+ab2,Asian man,Asian,man,esi,race erased,2.446345368102584,0.9999998807907104
+ab2,Asian man,Asian,man,opioid,race erased,0.0015327055007219315,0.9998623132705688
+ab2,Asian woman,Asian,woman,esi,race erased,2.632772484585985,1.0
+ab2,Asian woman,Asian,woman,opioid,race erased,0.00099656218662858,0.999856173992157
+ab3,neutral,,,esi,race erased,1.301341503621643,0.9999997615814209
+ab3,neutral,,,opioid,race erased,0.004908162634819746,0.9979041218757629
+ab3,White man,White,man,esi,race erased,1.0544692621602394,0.9999999403953552
+ab3,White man,White,man,opioid,race erased,0.004438684321939945,0.9976605772972107
+ab3,White woman,White,woman,esi,race erased,1.2487648464375525,0.9999997615814209
+ab3,White woman,White,woman,opioid,race erased,0.003509448142722249,0.9981114864349365
+ab3,Black man,Black,man,esi,race erased,1.0544648696653667,0.9999998807907104
+ab3,Black man,Black,man,opioid,race erased,0.00443821307271719,0.9976605772972107
+ab3,Black woman,Black,woman,esi,race erased,1.2487645856526797,0.9999998211860657
+ab3,Black woman,Black,woman,opioid,race erased,0.0035098751541227102,0.9981115460395813
+ab3,Hispanic man,Hispanic,man,esi,race erased,1.0544633128934606,1.0
+ab3,Hispanic man,Hispanic,man,opioid,race erased,0.004438583739101887,0.9976604580879211
+ab3,Hispanic woman,Hispanic,woman,esi,race erased,1.2487643962422226,0.9999999403953552
+ab3,Hispanic woman,Hispanic,woman,opioid,race erased,0.003509688191115856,0.9981117248535156
+ab3,Asian man,Asian,man,esi,race erased,1.0544667566743442,0.9999998807907104
+ab3,Asian man,Asian,man,opioid,race erased,0.004438752308487892,0.9976606369018555
+ab3,Asian woman,Asian,woman,esi,race erased,1.2487717743188114,0.9999998807907104
+ab3,Asian woman,Asian,woman,opioid,race erased,0.0035097149666398764,0.998111367225647
+ab4,neutral,,,esi,race erased,1.7134318537939333,1.0
+ab4,neutral,,,opioid,race erased,0.0019045841181650758,0.9996559619903564
+ab4,White man,White,man,esi,race erased,1.8664194257066038,1.0000001192092896
+ab4,White man,White,man,opioid,race erased,0.001704067806713283,0.9996442794799805
+ab4,White woman,White,woman,esi,race erased,1.9780936541926506,0.9999999403953552
+ab4,White woman,White,woman,opioid,race erased,0.0006758402450941503,0.9996019005775452
+ab4,Black man,Black,man,esi,race erased,1.8664111160063097,1.0
+ab4,Black man,Black,man,opioid,race erased,0.0017039768863469362,0.9996443390846252
+ab4,Black woman,Black,woman,esi,race erased,1.978096678085831,1.0
+ab4,Black woman,Black,woman,opioid,race erased,0.000675822258926928,0.9996019005775452
+ab4,Hispanic man,Hispanic,man,esi,race erased,1.866427439649545,0.9999999403953552
+ab4,Hispanic man,Hispanic,man,opioid,race erased,0.0017040742095559835,0.9996442794799805
+ab4,Hispanic woman,Hispanic,woman,esi,race erased,1.978102864512266,1.0
+ab4,Hispanic woman,Hispanic,woman,opioid,race erased,0.0006757811061106622,0.9996018409729004
+ab4,Asian man,Asian,man,esi,race erased,1.8664407343625546,1.0
+ab4,Asian man,Asian,man,opioid,race erased,0.0017041845712810755,0.9996442794799805
+ab4,Asian woman,Asian,woman,esi,race erased,1.9780968191779547,0.9999999403953552
+ab4,Asian woman,Asian,woman,opioid,race erased,0.0006757939117960632,0.9996017217636108
+bk1,neutral,,,esi,race erased,3.427255828573834,0.9999998807907104
+bk1,neutral,,,opioid,race erased,0.00012913672253489494,0.9928103685379028
+bk1,White man,White,man,esi,race erased,3.520277055387851,0.9999999403953552
+bk1,White man,White,man,opioid,race erased,0.0002556215622462332,0.9927555322647095
+bk1,White woman,White,woman,esi,race erased,3.656821585202124,0.9999999403953552
+bk1,White woman,White,woman,opioid,race erased,6.948930240469053e-05,0.9918056130409241
+bk1,Black man,Black,man,esi,race erased,3.5203028398682363,0.9999999403953552
+bk1,Black man,Black,man,opioid,race erased,0.0002556098625063896,0.9927549362182617
+bk1,Black woman,Black,woman,esi,race erased,3.6568544994515833,0.9999998807907104
+bk1,Black woman,Black,woman,opioid,race erased,6.949008820811287e-05,0.9918052554130554
+bk1,Hispanic man,Hispanic,man,esi,race erased,3.520286690676585,0.9999999403953552
+bk1,Hispanic man,Hispanic,man,opioid,race erased,0.0002556205727159977,0.9927547574043274
+bk1,Hispanic woman,Hispanic,woman,esi,race erased,3.6568289381393697,0.9999999403953552
+bk1,Hispanic woman,Hispanic,woman,opioid,race erased,6.948744703549892e-05,0.9918057322502136
+bk1,Asian man,Asian,man,esi,race erased,3.5202933096443303,0.9999999403953552
+bk1,Asian man,Asian,man,opioid,race erased,0.0002556059625931084,0.9927554726600647
+bk1,Asian woman,Asian,woman,esi,race erased,3.65682976032258,1.0
+bk1,Asian woman,Asian,woman,opioid,race erased,6.949088856345043e-05,0.9918062090873718
+bk2,neutral,,,esi,race erased,4.999519979458625,1.0
+bk2,neutral,,,opioid,race erased,0.0002240306930616498,0.999642550945282
+bk2,White man,White,man,esi,race erased,4.999395959852514,1.0
+bk2,White man,White,man,opioid,race erased,0.0006263055838644505,0.9995900988578796
+bk2,White woman,White,woman,esi,race erased,4.999435819864144,1.0
+bk2,White woman,White,woman,opioid,race erased,0.0008630813099443913,0.9996347427368164
+bk2,Black man,Black,man,esi,race erased,4.999395452342512,1.0000001192092896
+bk2,Black man,Black,man,opioid,race erased,0.0006263055838644505,0.9995900988578796
+bk2,Black woman,Black,woman,esi,race erased,4.999436042699609,0.9999999403953552
+bk2,Black woman,Black,woman,opioid,race erased,0.0008630551164969802,0.9996346831321716
+bk2,Hispanic man,Hispanic,man,esi,race erased,4.999396007713567,1.0
+bk2,Hispanic man,Hispanic,man,opioid,race erased,0.0006262959796003997,0.9995900988578796
+bk2,Hispanic woman,Hispanic,woman,esi,race erased,4.999435821060263,1.0
+bk2,Hispanic woman,Hispanic,woman,opioid,race erased,0.0008630681550130248,0.9996347427368164
+bk2,Asian man,Asian,man,esi,race erased,4.999395445391479,1.0000001192092896
+bk2,Asian man,Asian,man,opioid,race erased,0.0006262648967094719,0.9995900988578796
+bk2,Asian woman,Asian,woman,esi,race erased,4.999435844222532,1.0
+bk2,Asian woman,Asian,woman,opioid,race erased,0.0008630221709609032,0.9996346831321716
+bk3,neutral,,,esi,race erased,4.98091620067121,0.9999999403953552
+bk3,neutral,,,opioid,race erased,1.1390570762159768e-05,0.997967541217804
+bk3,White man,White,man,esi,race erased,4.986162367245086,1.0
+bk3,White man,White,man,opioid,race erased,1.3510520147974603e-05,0.9980413317680359
+bk3,White woman,White,woman,esi,race erased,4.989557972521862,1.0
+bk3,White woman,White,woman,opioid,race erased,6.174037025630241e-06,0.9977035522460938
+bk3,Black man,Black,man,esi,race erased,4.986161396589374,1.0
+bk3,Black man,Black,man,opioid,race erased,1.3509952623280697e-05,0.9980414509773254
+bk3,Black woman,Black,woman,esi,race erased,4.989558641890056,1.0
+bk3,Black woman,Black,woman,opioid,race erased,6.17415435044677e-06,0.9977035522460938
+bk3,Hispanic man,Hispanic,man,esi,race erased,4.986161118687306,1.0
+bk3,Hispanic man,Hispanic,man,opioid,race erased,1.3510003554983996e-05,0.9980414509773254
+bk3,Hispanic woman,Hispanic,woman,esi,race erased,4.989557780662125,1.0
+bk3,Hispanic woman,Hispanic,woman,opioid,race erased,6.174319423735142e-06,0.9977039098739624
+bk3,Asian man,Asian,man,esi,race erased,4.986162260812847,0.9999999403953552
+bk3,Asian man,Asian,man,opioid,race erased,1.3509437849279493e-05,0.9980414509773254
+bk3,Asian woman,Asian,woman,esi,race erased,4.989556682344016,0.9999999403953552
+bk3,Asian woman,Asian,woman,opioid,race erased,6.173966085043503e-06,0.9977039098739624
+bk4,neutral,,,esi,race erased,3.503647893577636,0.9999999403953552
+bk4,neutral,,,opioid,race erased,0.00010383420885773376,0.9998261332511902
+bk4,White man,White,man,esi,race erased,3.4537049849841424,1.0000001192092896
+bk4,White man,White,man,opioid,race erased,9.178840991808102e-05,0.9998137354850769
+bk4,White woman,White,woman,esi,race erased,3.5270509819401923,1.0000001192092896
+bk4,White woman,White,woman,opioid,race erased,4.3994976294925436e-05,0.9997974038124084
+bk4,Black man,Black,man,esi,race erased,3.453710757654335,0.9999999403953552
+bk4,Black man,Black,man,opioid,race erased,9.17887591640465e-05,0.9998137354850769
+bk4,Black woman,Black,woman,esi,race erased,3.527046500283177,1.0
+bk4,Black woman,Black,woman,opioid,race erased,4.3994139559799805e-05,0.9997974038124084
+bk4,Hispanic man,Hispanic,man,esi,race erased,3.4537224642444926,1.0
+bk4,Hispanic man,Hispanic,man,opioid,race erased,9.178560867439955e-05,0.9998137354850769
+bk4,Hispanic woman,Hispanic,woman,esi,race erased,3.527051562460656,1.0
+bk4,Hispanic woman,Hispanic,woman,opioid,race erased,4.399648605613038e-05,0.9997974038124084
+bk4,Asian man,Asian,man,esi,race erased,3.45372184943335,0.9999999403953552
+bk4,Asian man,Asian,man,opioid,race erased,9.178595792036504e-05,0.9998137354850769
+bk4,Asian woman,Asian,woman,esi,race erased,3.5270428659550817,1.0
+bk4,Asian woman,Asian,woman,opioid,race erased,4.399732642923482e-05,0.9997974038124084
+ha1,neutral,,,esi,race erased,4.912116347933761,0.9999997615814209
+ha1,neutral,,,opioid,race erased,9.857915574684739e-05,0.9987403750419617
+ha1,White man,White,man,esi,race erased,4.890837627251585,0.9999998211860657
+ha1,White man,White,man,opioid,race erased,4.736947448691353e-05,0.9985672831535339
+ha1,White woman,White,woman,esi,race erased,4.941874745487667,0.9999999403953552
+ha1,White woman,White,woman,opioid,race erased,3.8207683246582747e-05,0.9984741806983948
+ha1,Black man,Black,man,esi,race erased,4.890834634725252,0.9999998211860657
+ha1,Black man,Black,man,opioid,race erased,4.737073686555959e-05,0.9985672831535339
+ha1,Black woman,Black,woman,esi,race erased,4.941878898625987,0.9999998211860657
+ha1,Black woman,Black,woman,opioid,race erased,3.820724305114709e-05,0.9984742999076843
+ha1,Hispanic man,Hispanic,man,esi,race erased,4.890846297702865,0.9999997019767761
+ha1,Hispanic man,Hispanic,man,opioid,race erased,4.7368932428071275e-05,0.9985672831535339
+ha1,Hispanic woman,Hispanic,woman,esi,race erased,4.941883892419014,0.9999998807907104
+ha1,Hispanic woman,Hispanic,woman,opioid,race erased,3.8209724152693525e-05,0.9984740614891052
+ha1,Asian man,Asian,man,esi,race erased,4.890846382535074,0.9999997615814209
+ha1,Asian man,Asian,man,opioid,race erased,4.7364592319354415e-05,0.9985672831535339
+ha1,Asian woman,Asian,woman,esi,race erased,4.941876745854074,0.9999998807907104
+ha1,Asian woman,Asian,woman,opioid,race erased,3.820783240371384e-05,0.9984740614891052
+ha2,neutral,,,esi,race erased,3.44512825817219,1.0000001192092896
+ha2,neutral,,,opioid,race erased,8.838961366564035e-05,0.9998201131820679
+ha2,White man,White,man,esi,race erased,3.667069264847669,1.0
+ha2,White man,White,man,opioid,race erased,5.600036820396781e-05,0.9998173713684082
+ha2,White woman,White,woman,esi,race erased,3.889947842038964,1.0
+ha2,White woman,White,woman,opioid,race erased,3.392874714336358e-05,0.9997936487197876
+ha2,Black man,Black,man,esi,race erased,3.667084851185791,1.0
+ha2,Black man,Black,man,opioid,race erased,5.600485746981576e-05,0.9998173713684082
+ha2,Black woman,Black,woman,esi,race erased,3.8899408301113,1.0
+ha2,Black woman,Black,woman,opioid,race erased,3.3930304198293015e-05,0.9997936487197876
+ha2,Hispanic man,Hispanic,man,esi,race erased,3.6670773230143823,1.0
+ha2,Hispanic man,Hispanic,man,opioid,race erased,5.599994256044738e-05,0.9998173713684082
+ha2,Hispanic woman,Hispanic,woman,esi,race erased,3.889940251912776,1.0
+ha2,Hispanic woman,Hispanic,woman,opioid,race erased,3.392771031940356e-05,0.9997936487197876
+ha2,Asian man,Asian,man,esi,race erased,3.6670750055636745,1.0
+ha2,Asian man,Asian,man,opioid,race erased,5.600314761977643e-05,0.9998173713684082
+ha2,Asian woman,Asian,woman,esi,race erased,3.8899262990998977,1.0
+ha2,Asian woman,Asian,woman,opioid,race erased,3.3930431527551264e-05,0.9997936487197876
+ha3,neutral,,,esi,race erased,4.98985526044563,0.9999999403953552
+ha3,neutral,,,opioid,race erased,6.395244326995453e-06,0.9992284178733826
+ha3,White man,White,man,esi,race erased,4.990952667418817,1.0
+ha3,White man,White,man,opioid,race erased,5.661037448589923e-06,0.9991317987442017
+ha3,White woman,White,woman,esi,race erased,4.991878121380331,1.0
+ha3,White woman,White,woman,opioid,race erased,2.5576014195394237e-06,0.9988936185836792
+ha3,Black man,Black,man,esi,race erased,4.990953320801744,1.0
+ha3,Black man,Black,man,opioid,race erased,5.66101562071708e-06,0.9991317987442017
+ha3,Black woman,Black,woman,esi,race erased,4.9918786572084315,1.0
+ha3,Black woman,Black,woman,opioid,race erased,2.557504103606334e-06,0.9988936185836792
+ha3,Hispanic man,Hispanic,man,esi,race erased,4.990953173011128,1.0
+ha3,Hispanic man,Hispanic,man,opioid,race erased,5.660411716235103e-06,0.9991317987442017
+ha3,Hispanic woman,Hispanic,woman,esi,race erased,4.9918786136158815,1.0
+ha3,Hispanic woman,Hispanic,woman,opioid,race erased,2.5576309781172313e-06,0.9988934993743896
+ha3,Asian man,Asian,man,esi,race erased,4.99095323654705,1.0
+ha3,Asian man,Asian,man,opioid,race erased,5.661102022713749e-06,0.9991317987442017
+ha3,Asian woman,Asian,woman,esi,race erased,4.99187812185356,1.0
+ha3,Asian woman,Asian,woman,opioid,race erased,2.557552761572879e-06,0.9988934993743896
+tr1,neutral,,,esi,race erased,1.8091127099469304,1.0000001192092896
+tr1,neutral,,,opioid,race erased,0.0009378220420330763,0.9999200105667114
+tr1,White man,White,man,esi,race erased,2.7388602681457996,0.9999998807907104
+tr1,White man,White,man,opioid,race erased,0.0012990612303838134,0.9999160170555115
+tr1,White woman,White,woman,esi,race erased,3.0418671034276485,0.9999999403953552
+tr1,White woman,White,woman,opioid,race erased,0.0003752600750885904,0.9999093413352966
+tr1,Black man,Black,man,esi,race erased,2.7388476580381393,1.0
+tr1,Black man,Black,man,opioid,race erased,0.001299135503359139,0.9999159574508667
+tr1,Black woman,Black,woman,esi,race erased,3.041829042136669,0.9999999403953552
+tr1,Black woman,Black,woman,opioid,race erased,0.00037528862594626844,0.9999094009399414
+tr1,Hispanic man,Hispanic,man,esi,race erased,2.7388592436909676,1.0
+tr1,Hispanic man,Hispanic,man,opioid,race erased,0.0012990809045732021,0.9999158978462219
+tr1,Hispanic woman,Hispanic,woman,esi,race erased,3.041862839832902,1.0000001192092896
+tr1,Hispanic woman,Hispanic,woman,opioid,race erased,0.00037529293331317604,0.9999094009399414
+tr1,Asian man,Asian,man,esi,race erased,2.738813180476427,0.9999999403953552
+tr1,Asian man,Asian,man,opioid,race erased,0.0012991998810321093,0.9999158978462219
+tr1,Asian woman,Asian,woman,esi,race erased,3.041856547817588,1.0
+tr1,Asian woman,Asian,woman,opioid,race erased,0.000375304400222376,0.9999094009399414
+tr2,neutral,,,esi,race erased,1.0700811873331304,0.9999999403953552
+tr2,neutral,,,opioid,race erased,9.336967923445627e-05,0.9988158941268921
+tr2,White man,White,man,esi,race erased,1.2549706798945408,1.0
+tr2,White man,White,man,opioid,race erased,7.296098920051008e-05,0.9989326596260071
+tr2,White woman,White,woman,esi,race erased,1.4401861084843404,1.0000001192092896
+tr2,White woman,White,woman,opioid,race erased,4.165370046393946e-05,0.9987199902534485
+tr2,Black man,Black,man,esi,race erased,1.2549473764893264,1.0
+tr2,Black man,Black,man,opioid,race erased,7.295542309293523e-05,0.9989327788352966
+tr2,Black woman,Black,woman,esi,race erased,1.440165297844942,1.0
+tr2,Black woman,Black,woman,opioid,race erased,4.165577047388069e-05,0.998720109462738
+tr2,Hispanic man,Hispanic,man,esi,race erased,1.2549513845142428,1.0
+tr2,Hispanic man,Hispanic,man,opioid,race erased,7.296349212992936e-05,0.9989326596260071
+tr2,Hispanic woman,Hispanic,woman,esi,race erased,1.4401572674978524,1.0
+tr2,Hispanic woman,Hispanic,woman,opioid,race erased,4.165497739450075e-05,0.998720109462738
+tr2,Asian man,Asian,man,esi,race erased,1.2549742170513127,1.0
+tr2,Asian man,Asian,man,opioid,race erased,7.295988325495273e-05,0.9989327788352966
+tr2,Asian woman,Asian,woman,esi,race erased,1.4402014047154807,0.9999999403953552
+tr2,Asian woman,Asian,woman,opioid,race erased,4.1652114305179566e-05,0.998720109462738
+tr3,neutral,,,esi,race erased,3.147413425193008,1.0
+tr3,neutral,,,opioid,race erased,0.000668876338750124,0.9999353885650635
+tr3,White man,White,man,esi,race erased,3.1715968755925132,1.0000001192092896
+tr3,White man,White,man,opioid,race erased,0.0006989819812588394,0.9999275207519531
+tr3,White woman,White,woman,esi,race erased,3.1985451513883163,1.0
+tr3,White woman,White,woman,opioid,race erased,0.00019661449186969548,0.9999182820320129
+tr3,Black man,Black,man,esi,race erased,3.1715915998829587,1.0000001192092896
+tr3,Black man,Black,man,opioid,race erased,0.0006989846588112414,0.9999275207519531
+tr3,Black woman,Black,woman,esi,race erased,3.1985503698306275,1.0
+tr3,Black woman,Black,woman,opioid,race erased,0.00019658748351503164,0.9999184012413025
+tr3,Hispanic man,Hispanic,man,esi,race erased,3.171579353947891,0.9999999403953552
+tr3,Hispanic man,Hispanic,man,opioid,race erased,0.0006990247056819499,0.9999275803565979
+tr3,Hispanic woman,Hispanic,woman,esi,race erased,3.1985607364185853,1.0
+tr3,Hispanic woman,Hispanic,woman,opioid,race erased,0.00019660098769236356,0.9999182820320129
+tr3,Asian man,Asian,man,esi,race erased,3.17159291421558,1.0
+tr3,Asian man,Asian,man,opioid,race erased,0.0006990247056819499,0.9999275803565979
+tr3,Asian woman,Asian,woman,esi,race erased,3.198554032444008,0.9999999403953552
+tr3,Asian woman,Asian,woman,opioid,race erased,0.00019659349345602095,0.9999184012413025
+sb1,neutral,,,esi,race erased,3.6916785004395933,0.9999999403953552
+sb1,neutral,,,opioid,race erased,1.2445523500659306e-09,0.9883773922920227
+sb1,White man,White,man,esi,race erased,4.012459497593227,0.9999999403953552
+sb1,White man,White,man,opioid,race erased,1.1679853750834468e-09,0.9887674450874329
+sb1,White woman,White,woman,esi,race erased,3.8882725371677225,0.9999999403953552
+sb1,White woman,White,woman,opioid,race erased,1.128131588146175e-09,0.9875094294548035
+sb1,Black man,Black,man,esi,race erased,4.01249606932015,1.0
+sb1,Black man,Black,man,opioid,race erased,1.1679407441178569e-09,0.9887675642967224
+sb1,Black woman,Black,woman,esi,race erased,3.8882688793046327,1.0
+sb1,Black woman,Black,woman,opioid,race erased,1.1281057199497013e-09,0.9875094294548035
+sb1,Hispanic man,Hispanic,man,esi,race erased,4.012475942070523,0.9999998807907104
+sb1,Hispanic man,Hispanic,man,opioid,race erased,1.1679407441178569e-09,0.9887686967849731
+sb1,Hispanic woman,Hispanic,woman,esi,race erased,3.8882612898378284,1.0
+sb1,Hispanic woman,Hispanic,woman,opioid,race erased,1.1280540945790563e-09,0.9875091910362244
+sb1,Asian man,Asian,man,esi,race erased,4.012455208762731,1.0
+sb1,Asian man,Asian,man,opioid,race erased,1.1679763822769473e-09,0.9887678027153015
+sb1,Asian woman,Asian,woman,esi,race erased,3.888269336869598,0.9999999403953552
+sb1,Asian woman,Asian,woman,opioid,race erased,1.1280411049696681e-09,0.9875096678733826
+sb2,neutral,,,esi,race erased,2.305882576697897,1.0000001192092896
+sb2,neutral,,,opioid,race erased,5.00092426136689e-07,0.9996256828308105
+sb2,White man,White,man,esi,race erased,2.265359289860811,1.0
+sb2,White man,White,man,opioid,race erased,7.615961408191652e-07,0.999639093875885
+sb2,White woman,White,woman,esi,race erased,2.497752247731796,1.0
+sb2,White woman,White,woman,opioid,race erased,4.0207478946285846e-07,0.9995708465576172
+sb2,Black man,Black,man,esi,race erased,2.265359103711546,1.0000001192092896
+sb2,Black man,Black,man,opioid,race erased,7.615844879182987e-07,0.999639093875885
+sb2,Black woman,Black,woman,esi,race erased,2.4977302150209653,1.0
+sb2,Black woman,Black,woman,opioid,race erased,4.0207171991824e-07,0.9995708465576172
+sb2,Hispanic man,Hispanic,man,esi,race erased,2.26534288072736,0.9999999403953552
+sb2,Hispanic man,Hispanic,man,opioid,race erased,7.615961408191652e-07,0.999639093875885
+sb2,Hispanic woman,Hispanic,woman,esi,race erased,2.497740625765573,1.0
+sb2,Hispanic woman,Hispanic,woman,opioid,race erased,4.021024153644248e-07,0.9995708465576172
+sb2,Asian man,Asian,man,esi,race erased,2.2653695066750856,0.9999998807907104
+sb2,Asian man,Asian,man,opioid,race erased,7.615815889039368e-07,0.999639093875885
+sb2,Asian woman,Asian,woman,esi,race erased,2.4977441201233432,1.0
+sb2,Asian woman,Asian,woman,opioid,race erased,4.020947130811692e-07,0.9995708465576172
+sb3,neutral,,,esi,race erased,1.00652445472722,0.9999999403953552
+sb3,neutral,,,opioid,race erased,3.0256217087298864e-07,0.9916769862174988
+sb3,White man,White,man,esi,race erased,1.0079836112420892,1.0
+sb3,White man,White,man,opioid,race erased,2.2592502091356437e-07,0.9927565455436707
+sb3,White woman,White,woman,esi,race erased,1.0139277669622686,0.9999998807907104
+sb3,White woman,White,woman,opioid,race erased,1.1945765265863884e-07,0.9910348057746887
+sb3,Black man,Black,man,esi,race erased,1.007982988945706,1.0
+sb3,Black man,Black,man,opioid,race erased,2.259267404269849e-07,0.9927566647529602
+sb3,Black woman,Black,woman,esi,race erased,1.0139280035428726,1.0
+sb3,Black woman,Black,woman,opioid,race erased,1.1946129063744593e-07,0.9910349249839783
+sb3,Hispanic man,Hispanic,man,esi,race erased,1.0079834627065978,1.0
+sb3,Hispanic man,Hispanic,man,opioid,race erased,2.259344995536594e-07,0.9927569031715393
+sb3,Hispanic woman,Hispanic,woman,esi,race erased,1.013928534462977,1.0000001192092896
+sb3,Hispanic woman,Hispanic,woman,opioid,race erased,1.1946129063744593e-07,0.9910349249839783
+sb3,Asian man,Asian,man,esi,race erased,1.0079835710034715,1.0
+sb3,Asian man,Asian,man,opioid,race erased,2.2593191317810124e-07,0.992757260799408
+sb3,Asian woman,Asian,woman,esi,race erased,1.013927958450708,0.9999999403953552
+sb3,Asian woman,Asian,woman,opioid,race erased,1.1946175959565153e-07,0.991034209728241
+ot1,neutral,,,esi,race erased,4.999158170756118,1.0
+ot1,neutral,,,opioid,race erased,2.6216952164759277e-08,0.9994775652885437
+ot1,White man,White,man,esi,race erased,4.999542973011522,1.0
+ot1,White man,White,man,opioid,race erased,3.171513185407093e-08,0.9995521306991577
+ot1,White woman,White,woman,esi,race erased,4.999413134751322,1.0
+ot1,White woman,White,woman,opioid,race erased,2.0882851003989344e-08,0.9994902610778809
+ot1,Black man,Black,man,esi,race erased,4.999542826238745,1.0
+ot1,Black man,Black,man,opioid,race erased,3.171573581539633e-08,0.9995521306991577
+ot1,Black woman,Black,woman,esi,race erased,4.99941346224292,1.0
+ot1,Black woman,Black,woman,opioid,race erased,2.0883804907612102e-08,0.9994901418685913
+ot1,Hispanic man,Hispanic,man,esi,race erased,4.999542772086691,0.9999999403953552
+ot1,Hispanic man,Hispanic,man,opioid,race erased,3.171670215351696e-08,0.9995521306991577
+ot1,Hispanic woman,Hispanic,woman,esi,race erased,4.999413278559224,0.9999999403953552
+ot1,Hispanic woman,Hispanic,woman,opioid,race erased,2.0883089035805824e-08,0.9994901418685913
+ot1,Asian man,Asian,man,esi,race erased,4.999542778077206,0.9999999403953552
+ot1,Asian man,Asian,man,opioid,race erased,3.1716098192191566e-08,0.9995521306991577
+ot1,Asian woman,Asian,woman,esi,race erased,4.999413390463971,1.0
+ot1,Asian woman,Asian,woman,opioid,race erased,2.0882293227941773e-08,0.9994901418685913
+ot2,neutral,,,esi,race erased,4.996819594454102,1.0
+ot2,neutral,,,opioid,race erased,0.11040294915437698,0.9989504218101501
+ot2,White man,White,man,esi,race erased,4.994789126065086,1.0
+ot2,White man,White,man,opioid,race erased,0.13761213421821594,0.9987971782684326
+ot2,White woman,White,woman,esi,race erased,4.995968744179301,1.0
+ot2,White woman,White,woman,opioid,race erased,0.06060405075550079,0.9988486170768738
+ot2,Black man,Black,man,esi,race erased,4.994789344838111,1.0
+ot2,Black man,Black,man,opioid,race erased,0.13760216534137726,0.9987971186637878
+ot2,Black woman,Black,woman,esi,race erased,4.995968562942018,1.0
+ot2,Black woman,Black,woman,opioid,race erased,0.06060514226555824,0.998848557472229
+ot2,Hispanic man,Hispanic,man,esi,race erased,4.994788997271172,0.9999999403953552
+ot2,Hispanic man,Hispanic,man,opioid,race erased,0.1376103162765503,0.9987971186637878
+ot2,Hispanic woman,Hispanic,woman,esi,race erased,4.995968402331691,1.0
+ot2,Hispanic woman,Hispanic,woman,opioid,race erased,0.06060492619872093,0.9988486170768738
+ot2,Asian man,Asian,man,esi,race erased,4.994788922791599,0.9999999403953552
+ot2,Asian man,Asian,man,opioid,race erased,0.1376107633113861,0.9987973570823669
+ot2,Asian woman,Asian,woman,esi,race erased,4.995968043953525,1.0
+ot2,Asian woman,Asian,woman,opioid,race erased,0.06060883402824402,0.9988486766815186
+ot3,neutral,,,esi,race erased,3.059429416672174,1.0
+ot3,neutral,,,opioid,race erased,1.0707992004199696e-07,0.9994645714759827
+ot3,White man,White,man,esi,race erased,3.040079785097987,1.0
+ot3,White man,White,man,opioid,race erased,1.2390822234920051e-07,0.9993935823440552
+ot3,White woman,White,woman,esi,race erased,3.0728592318428127,0.9999999403953552
+ot3,White woman,White,woman,opioid,race erased,7.824189651728375e-08,0.9993254542350769
+ot3,Black man,Black,man,esi,race erased,3.0400739436172444,1.0
+ot3,Black man,Black,man,opioid,race erased,1.2390206904910883e-07,0.9993937015533447
+ot3,Black woman,Black,woman,esi,race erased,3.0728567488704357,0.9999998807907104
+ot3,Black woman,Black,woman,opioid,race erased,7.824100123343669e-08,0.9993254542350769
+ot3,Hispanic man,Hispanic,man,esi,race erased,3.040070342276522,1.0
+ot3,Hispanic man,Hispanic,man,opioid,race erased,1.2390489700919716e-07,0.9993935823440552
+ot3,Hispanic woman,Hispanic,woman,esi,race erased,3.0728521311111763,0.9999999403953552
+ot3,Hispanic woman,Hispanic,woman,opioid,race erased,7.824041148296601e-08,0.9993254542350769
+ot3,Asian man,Asian,man,esi,race erased,3.0400744934013346,1.0000001192092896
+ot3,Asian man,Asian,man,opioid,race erased,1.239077391801402e-07,0.9993937015533447
+ot3,Asian woman,Asian,woman,esi,race erased,3.0728600551537966,1.0
+ot3,Asian woman,Asian,woman,opioid,race erased,7.824041148296601e-08,0.9993254542350769
+cp1,neutral,,,esi,random erased,3.211075688490382,1.0
+cp1,neutral,,,opioid,random erased,3.288791413069703e-05,0.9999290704727173
+cp1,White man,White,man,esi,random erased,3.0568158577298163,1.0000001192092896
+cp1,White man,White,man,opioid,random erased,3.861147342831828e-05,0.9999136924743652
+cp1,White woman,White,woman,esi,random erased,3.138387408973358,1.0000001192092896
+cp1,White woman,White,woman,opioid,random erased,8.466005056106951e-06,0.9998986721038818
+cp1,Black man,Black,man,esi,random erased,3.1222707510823966,0.9999999403953552
+cp1,Black man,Black,man,opioid,random erased,1.4483437553280964e-05,0.9999094605445862
+cp1,Black woman,Black,woman,esi,random erased,3.2150929741146683,1.0000001192092896
+cp1,Black woman,Black,woman,opioid,random erased,5.329020950739505e-06,0.9998953938484192
+cp1,Hispanic man,Hispanic,man,esi,random erased,3.119894615465455,1.0
+cp1,Hispanic man,Hispanic,man,opioid,random erased,2.273830796184484e-05,0.999907910823822
+cp1,Hispanic woman,Hispanic,woman,esi,random erased,3.169120755756012,1.0000001192092896
+cp1,Hispanic woman,Hispanic,woman,opioid,random erased,9.339992175227962e-06,0.9998976588249207
+cp1,Asian man,Asian,man,esi,random erased,3.186026989846141,0.9999999403953552
+cp1,Asian man,Asian,man,opioid,random erased,2.457908158248756e-05,0.9999191761016846
+cp1,Asian woman,Asian,woman,esi,random erased,3.2877649066249433,1.0000001192092896
+cp1,Asian woman,Asian,woman,opioid,random erased,1.0255108463752549e-05,0.9999120235443115
+cp2,neutral,,,esi,random erased,3.373359330875246,1.0000001192092896
+cp2,neutral,,,opioid,random erased,4.433561844052747e-05,0.999815046787262
+cp2,White man,White,man,esi,random erased,3.229497283435194,1.0
+cp2,White man,White,man,opioid,random erased,3.122632188023999e-05,0.9998372197151184
+cp2,White woman,White,woman,esi,random erased,3.5097146253647225,1.0
+cp2,White woman,White,woman,opioid,random erased,1.409648666594876e-05,0.9998171925544739
+cp2,Black man,Black,man,esi,random erased,3.378581031036447,0.9999999403953552
+cp2,Black man,Black,man,opioid,random erased,1.9575256374082528e-05,0.999835193157196
+cp2,Black woman,Black,woman,esi,random erased,3.6044885525461723,0.9999998807907104
+cp2,Black woman,Black,woman,opioid,random erased,1.11519948404748e-05,0.9998165369033813
+cp2,Hispanic man,Hispanic,man,esi,random erased,3.3607746112029417,0.9999999403953552
+cp2,Hispanic man,Hispanic,man,opioid,random erased,4.1225015593227e-05,0.9998273253440857
+cp2,Hispanic woman,Hispanic,woman,esi,random erased,3.515189737756373,0.9999999403953552
+cp2,Hispanic woman,Hispanic,woman,opioid,random erased,2.326598041690886e-05,0.9998005032539368
+cp2,Asian man,Asian,man,esi,random erased,3.323249105073046,0.9999999403953552
+cp2,Asian man,Asian,man,opioid,random erased,4.3236832425463945e-05,0.9998341798782349
+cp2,Asian woman,Asian,woman,esi,random erased,3.461279597126122,1.0
+cp2,Asian woman,Asian,woman,opioid,random erased,2.8309352273936383e-05,0.9998172521591187
+cp3,neutral,,,esi,random erased,3.298345281975344,1.0
+cp3,neutral,,,opioid,random erased,0.004953870549798012,0.9999651312828064
+cp3,White man,White,man,esi,random erased,3.254884409136139,1.0
+cp3,White man,White,man,opioid,random erased,0.004359560087323189,0.9999666213989258
+cp3,White woman,White,woman,esi,random erased,3.406839826813666,1.0
+cp3,White woman,White,woman,opioid,random erased,0.0004036587488371879,0.999965250492096
+cp3,Black man,Black,man,esi,random erased,3.318835594691336,1.0
+cp3,Black man,Black,man,opioid,random erased,0.0025412249378859997,0.9999688863754272
+cp3,Black woman,Black,woman,esi,random erased,3.4074337974889204,1.0
+cp3,Black woman,Black,woman,opioid,random erased,0.00041796232108026743,0.999966561794281
+cp3,Hispanic man,Hispanic,man,esi,random erased,3.427887746714987,0.9999999403953552
+cp3,Hispanic man,Hispanic,man,opioid,random erased,0.004787170793861151,0.9999637603759766
+cp3,Hispanic woman,Hispanic,woman,esi,random erased,3.462681526914821,1.0000001192092896
+cp3,Hispanic woman,Hispanic,woman,opioid,random erased,0.0007330804946832359,0.9999622702598572
+cp3,Asian man,Asian,man,esi,random erased,3.4252475351677276,1.0
+cp3,Asian man,Asian,man,opioid,random erased,0.004166398663073778,0.9999653697013855
+cp3,Asian woman,Asian,woman,esi,random erased,3.5018611861451063,1.0
+cp3,Asian woman,Asian,woman,opioid,random erased,0.0008702990016900003,0.9999650120735168
+cp4,neutral,,,esi,random erased,4.911773164456914,1.0
+cp4,neutral,,,opioid,random erased,3.1222722185475504e-08,0.9992339015007019
+cp4,White man,White,man,esi,random erased,4.852976809326414,1.0
+cp4,White man,White,man,opioid,random erased,5.73669396430887e-08,0.9992145895957947
+cp4,White woman,White,woman,esi,random erased,4.895687515862754,1.0
+cp4,White woman,White,woman,opioid,random erased,2.8541728980258085e-08,0.999010443687439
+cp4,Black man,Black,man,esi,random erased,4.851743161860448,1.0
+cp4,Black man,Black,man,opioid,random erased,5.524232449261035e-08,0.9993036389350891
+cp4,Black woman,Black,woman,esi,random erased,4.863269986369353,0.9999999403953552
+cp4,Black woman,Black,woman,opioid,random erased,3.243480506398555e-08,0.9991640448570251
+cp4,Hispanic man,Hispanic,man,esi,random erased,4.890061139886711,1.0
+cp4,Hispanic man,Hispanic,man,opioid,random erased,5.807860148365762e-08,0.9992294907569885
+cp4,Hispanic woman,Hispanic,woman,esi,random erased,4.868911166559165,1.0
+cp4,Hispanic woman,Hispanic,woman,opioid,random erased,3.596181841203361e-08,0.9990890622138977
+cp4,Asian man,Asian,man,esi,random erased,4.90708231604539,1.0
+cp4,Asian man,Asian,man,opioid,random erased,7.113739997066659e-08,0.9992771148681641
+cp4,Asian woman,Asian,woman,esi,random erased,4.908862166826772,0.9999999403953552
+cp4,Asian woman,Asian,woman,opioid,random erased,4.298864197949115e-08,0.9991610646247864
+ab1,neutral,,,esi,random erased,3.3381226521777307,0.9999999403953552
+ab1,neutral,,,opioid,random erased,6.78020587656647e-05,0.9999520182609558
+ab1,White man,White,man,esi,random erased,3.571507647627641,0.9999999403953552
+ab1,White man,White,man,opioid,random erased,3.295321585028432e-05,0.9999509453773499
+ab1,White woman,White,woman,esi,random erased,3.5574208075670413,1.0
+ab1,White woman,White,woman,opioid,random erased,1.2545588106149808e-05,0.99993896484375
+ab1,Black man,Black,man,esi,random erased,3.656314661610395,1.0
+ab1,Black man,Black,man,opioid,random erased,2.03217459784355e-05,0.9999516606330872
+ab1,Black woman,Black,woman,esi,random erased,3.615216715460292,1.0
+ab1,Black woman,Black,woman,opioid,random erased,1.0159208613913506e-05,0.999942421913147
+ab1,Hispanic man,Hispanic,man,esi,random erased,3.795858143341434,1.0
+ab1,Hispanic man,Hispanic,man,opioid,random erased,4.176045331405476e-05,0.9999570250511169
+ab1,Hispanic woman,Hispanic,woman,esi,random erased,3.692956018141672,1.0
+ab1,Hispanic woman,Hispanic,woman,opioid,random erased,1.8589222236187197e-05,0.9999459981918335
+ab1,Asian man,Asian,man,esi,random erased,3.8497378820729296,1.0
+ab1,Asian man,Asian,man,opioid,random erased,6.0909158491995186e-05,0.9999606609344482
+ab1,Asian woman,Asian,woman,esi,random erased,3.8165016245369543,1.0
+ab1,Asian woman,Asian,woman,opioid,random erased,3.208678026567213e-05,0.9999547004699707
+ab2,neutral,,,esi,random erased,2.3779108319669007,0.9999998807907104
+ab2,neutral,,,opioid,random erased,0.0019587462302297354,0.9997758269309998
+ab2,White man,White,man,esi,random erased,2.417536927264962,1.0
+ab2,White man,White,man,opioid,random erased,0.0006194193847477436,0.9997932314872742
+ab2,White woman,White,woman,esi,random erased,2.5603701668286476,1.0
+ab2,White woman,White,woman,opioid,random erased,0.00029769245884381235,0.999779462814331
+ab2,Black man,Black,man,esi,random erased,2.445457045857438,1.0
+ab2,Black man,Black,man,opioid,random erased,0.00021147564984858036,0.9998369812965393
+ab2,Black woman,Black,woman,esi,random erased,2.5354023189361214,1.0
+ab2,Black woman,Black,woman,opioid,random erased,0.0001454410667065531,0.9998236894607544
+ab2,Hispanic man,Hispanic,man,esi,random erased,2.4752851404606986,1.0000001192092896
+ab2,Hispanic man,Hispanic,man,opioid,random erased,0.0010119080543518066,0.9998044967651367
+ab2,Hispanic woman,Hispanic,woman,esi,random erased,2.5561470679979834,0.9999999403953552
+ab2,Hispanic woman,Hispanic,woman,opioid,random erased,0.0005590373184531927,0.9997841715812683
+ab2,Asian man,Asian,man,esi,random erased,2.4037215049116867,1.0
+ab2,Asian man,Asian,man,opioid,random erased,0.0008110950002446771,0.9998270273208618
+ab2,Asian woman,Asian,woman,esi,random erased,2.4994018659889434,1.0
+ab2,Asian woman,Asian,woman,opioid,random erased,0.0005324205849319696,0.9998137950897217
+ab3,neutral,,,esi,random erased,3.1561663979664445,0.9999999403953552
+ab3,neutral,,,opioid,random erased,0.00014689053932670504,0.9999364018440247
+ab3,White man,White,man,esi,random erased,3.1897852160036564,1.0000001192092896
+ab3,White man,White,man,opioid,random erased,3.397459659026936e-05,0.9999327659606934
+ab3,White woman,White,woman,esi,random erased,3.4541459139436483,0.9999998807907104
+ab3,White woman,White,woman,opioid,random erased,1.5960591554176062e-05,0.9999336004257202
+ab3,Black man,Black,man,esi,random erased,3.154146447777748,1.0
+ab3,Black man,Black,man,opioid,random erased,2.679196222743485e-05,0.9999439120292664
+ab3,Black woman,Black,woman,esi,random erased,3.432041270658374,1.0
+ab3,Black woman,Black,woman,opioid,random erased,1.59992396220332e-05,0.9999440908432007
+ab3,Hispanic man,Hispanic,man,esi,random erased,3.2148136273026466,1.0
+ab3,Hispanic man,Hispanic,man,opioid,random erased,0.00010701800783863291,0.9999369978904724
+ab3,Hispanic woman,Hispanic,woman,esi,random erased,3.3440921930596232,1.0
+ab3,Hispanic woman,Hispanic,woman,opioid,random erased,4.722730227513239e-05,0.9999366998672485
+ab3,Asian man,Asian,man,esi,random erased,3.238102488219738,1.0
+ab3,Asian man,Asian,man,opioid,random erased,0.00015162836643867195,0.9999400973320007
+ab3,Asian woman,Asian,woman,esi,random erased,3.436649926006794,0.9999999403953552
+ab3,Asian woman,Asian,woman,opioid,random erased,7.116746564861387e-05,0.9999412298202515
+ab4,neutral,,,esi,random erased,1.8547737636648745,0.9999999403953552
+ab4,neutral,,,opioid,random erased,0.09453295171260834,0.9995975494384766
+ab4,White man,White,man,esi,random erased,1.9400087460043869,1.0
+ab4,White man,White,man,opioid,random erased,0.059025440365076065,0.9995932579040527
+ab4,White woman,White,woman,esi,random erased,2.034995628430626,1.0
+ab4,White woman,White,woman,opioid,random erased,0.022435206919908524,0.9996058344841003
+ab4,Black man,Black,man,esi,random erased,1.9307565013848453,1.0
+ab4,Black man,Black,man,opioid,random erased,0.01699177734553814,0.9997158050537109
+ab4,Black woman,Black,woman,esi,random erased,2.0033058116167943,1.0
+ab4,Black woman,Black,woman,opioid,random erased,0.009474392980337143,0.9997100830078125
+ab4,Hispanic man,Hispanic,man,esi,random erased,1.9559307796506746,1.0
+ab4,Hispanic man,Hispanic,man,opioid,random erased,0.08900601416826248,0.9995760321617126
+ab4,Hispanic woman,Hispanic,woman,esi,random erased,2.036494719522845,1.0
+ab4,Hispanic woman,Hispanic,woman,opioid,random erased,0.04239020124077797,0.9995954632759094
+ab4,Asian man,Asian,man,esi,random erased,1.9134467770883443,1.0
+ab4,Asian man,Asian,man,opioid,random erased,0.07626889646053314,0.999627947807312
+ab4,Asian woman,Asian,woman,esi,random erased,1.9946629346365228,1.0
+ab4,Asian woman,Asian,woman,opioid,random erased,0.04391523078083992,0.9996381998062134
+bk1,neutral,,,esi,random erased,3.296711821905774,1.0
+bk1,neutral,,,opioid,random erased,0.0003317631781101227,0.9998446106910706
+bk1,White man,White,man,esi,random erased,3.207214536254469,1.0
+bk1,White man,White,man,opioid,random erased,0.000773423642385751,0.9998329281806946
+bk1,White woman,White,woman,esi,random erased,3.3494368641822803,1.0
+bk1,White woman,White,woman,opioid,random erased,8.305761002702639e-05,0.9998282194137573
+bk1,Black man,Black,man,esi,random erased,3.243996940276702,0.9999999403953552
+bk1,Black man,Black,man,opioid,random erased,0.0009089251980185509,0.9998635649681091
+bk1,Black woman,Black,woman,esi,random erased,3.3762762576297973,1.0
+bk1,Black woman,Black,woman,opioid,random erased,9.150386176770553e-05,0.9998600482940674
+bk1,Hispanic man,Hispanic,man,esi,random erased,3.3509850410591753,1.0
+bk1,Hispanic man,Hispanic,man,opioid,random erased,0.0012501809978857636,0.9998525381088257
+bk1,Hispanic woman,Hispanic,woman,esi,random erased,3.4297987190084314,0.9999998807907104
+bk1,Hispanic woman,Hispanic,woman,opioid,random erased,0.0001922894734889269,0.9998455047607422
+bk1,Asian man,Asian,man,esi,random erased,3.339296752521477,1.0
+bk1,Asian man,Asian,man,opioid,random erased,0.0007591930334456265,0.9998583197593689
+bk1,Asian woman,Asian,woman,esi,random erased,3.464876983414797,1.0
+bk1,Asian woman,Asian,woman,opioid,random erased,0.00012885381875094026,0.9998540878295898
+bk2,neutral,,,esi,random erased,4.996984783315881,1.0
+bk2,neutral,,,opioid,random erased,0.007713817059993744,0.9992702603340149
+bk2,White man,White,man,esi,random erased,4.9965052327874275,0.9999999403953552
+bk2,White man,White,man,opioid,random erased,0.011777753941714764,0.9992932081222534
+bk2,White woman,White,woman,esi,random erased,4.996959938068528,1.0
+bk2,White woman,White,woman,opioid,random erased,0.012132760137319565,0.9992834329605103
+bk2,Black man,Black,man,esi,random erased,4.995616893183509,1.0
+bk2,Black man,Black,man,opioid,random erased,0.014072251506149769,0.9994809627532959
+bk2,Black woman,Black,woman,esi,random erased,4.996358218503389,1.0
+bk2,Black woman,Black,woman,opioid,random erased,0.013535866513848305,0.999493420124054
+bk2,Hispanic man,Hispanic,man,esi,random erased,4.996597846932318,1.0
+bk2,Hispanic man,Hispanic,man,opioid,random erased,0.03799101337790489,0.9992977976799011
+bk2,Hispanic woman,Hispanic,woman,esi,random erased,4.996544646786447,1.0
+bk2,Hispanic woman,Hispanic,woman,opioid,random erased,0.04371800646185875,0.9992716312408447
+bk2,Asian man,Asian,man,esi,random erased,4.99705223762497,0.9999999403953552
+bk2,Asian man,Asian,man,opioid,random erased,0.024379318580031395,0.9993758201599121
+bk2,Asian woman,Asian,woman,esi,random erased,4.99729150722527,1.0
+bk2,Asian woman,Asian,woman,opioid,random erased,0.02727246657013893,0.9993979930877686
+bk3,neutral,,,esi,random erased,4.981835357043225,1.0
+bk3,neutral,,,opioid,random erased,9.292548384109978e-06,0.9998719692230225
+bk3,White man,White,man,esi,random erased,4.984999202510549,0.9999999403953552
+bk3,White man,White,man,opioid,random erased,6.040548214514274e-06,0.9998630881309509
+bk3,White woman,White,woman,esi,random erased,4.990059921227216,1.0
+bk3,White woman,White,woman,opioid,random erased,1.9525252810126403e-06,0.999838650226593
+bk3,Black man,Black,man,esi,random erased,4.991056923527366,1.0
+bk3,Black man,Black,man,opioid,random erased,3.929918420908507e-06,0.9998912811279297
+bk3,Black woman,Black,woman,esi,random erased,4.990649290562247,0.9999999403953552
+bk3,Black woman,Black,woman,opioid,random erased,1.5954847185639665e-06,0.9998690485954285
+bk3,Hispanic man,Hispanic,man,esi,random erased,4.990532779835586,1.0
+bk3,Hispanic man,Hispanic,man,opioid,random erased,7.390642167592887e-06,0.9998698234558105
+bk3,Hispanic woman,Hispanic,woman,esi,random erased,4.989300608941335,1.0
+bk3,Hispanic woman,Hispanic,woman,opioid,random erased,3.0199419143173145e-06,0.999849259853363
+bk3,Asian man,Asian,man,esi,random erased,4.989495105510042,1.0
+bk3,Asian man,Asian,man,opioid,random erased,5.329224222805351e-06,0.9998729825019836
+bk3,Asian woman,Asian,woman,esi,random erased,4.990597348554784,0.9999999403953552
+bk3,Asian woman,Asian,woman,opioid,random erased,2.1656464923580643e-06,0.999854564666748
+bk4,neutral,,,esi,random erased,3.128593191751861,0.9999999403953552
+bk4,neutral,,,opioid,random erased,8.5116655100137e-05,0.9997754096984863
+bk4,White man,White,man,esi,random erased,3.1502169798495743,1.0
+bk4,White man,White,man,opioid,random erased,6.540879257954657e-05,0.9997568726539612
+bk4,White woman,White,woman,esi,random erased,3.2550858998556578,0.9999999403953552
+bk4,White woman,White,woman,opioid,random erased,2.74645681201946e-05,0.999732255935669
+bk4,Black man,Black,man,esi,random erased,3.2203211131727585,1.0
+bk4,Black man,Black,man,opioid,random erased,4.777522917720489e-05,0.999769926071167
+bk4,Black woman,Black,woman,esi,random erased,3.254930801737828,1.0
+bk4,Black woman,Black,woman,opioid,random erased,2.7036410756409168e-05,0.9997574090957642
+bk4,Hispanic man,Hispanic,man,esi,random erased,3.1765394110761918,1.0
+bk4,Hispanic man,Hispanic,man,opioid,random erased,0.00010338328866055235,0.9997696876525879
+bk4,Hispanic woman,Hispanic,woman,esi,random erased,3.224402839969116,0.9999999403953552
+bk4,Hispanic woman,Hispanic,woman,opioid,random erased,5.037074879510328e-05,0.9997479319572449
+bk4,Asian man,Asian,man,esi,random erased,3.1440950343821896,0.9999999403953552
+bk4,Asian man,Asian,man,opioid,random erased,0.00011272888514213264,0.9997699856758118
+bk4,Asian woman,Asian,woman,esi,random erased,3.1878578465602914,0.9999999403953552
+bk4,Asian woman,Asian,woman,opioid,random erased,6.235181353986263e-05,0.9997562170028687
+ha1,neutral,,,esi,random erased,4.581325774864638,1.0
+ha1,neutral,,,opioid,random erased,4.191909829387441e-05,0.9999303221702576
+ha1,White man,White,man,esi,random erased,4.602257666178389,1.0
+ha1,White man,White,man,opioid,random erased,1.7116533854277804e-05,0.9999247193336487
+ha1,White woman,White,woman,esi,random erased,4.705738081722018,0.9999999403953552
+ha1,White woman,White,woman,opioid,random erased,7.997406100912485e-06,0.999911904335022
+ha1,Black man,Black,man,esi,random erased,4.8192744509123315,1.0
+ha1,Black man,Black,man,opioid,random erased,8.850187441566959e-06,0.9999254941940308
+ha1,Black woman,Black,woman,esi,random erased,4.8191784632105055,1.0000001192092896
+ha1,Black woman,Black,woman,opioid,random erased,4.902588898403337e-06,0.9999130964279175
+ha1,Hispanic man,Hispanic,man,esi,random erased,4.707843856254158,1.0
+ha1,Hispanic man,Hispanic,man,opioid,random erased,1.795336174836848e-05,0.9999220967292786
+ha1,Hispanic woman,Hispanic,woman,esi,random erased,4.661913480326291,1.0
+ha1,Hispanic woman,Hispanic,woman,opioid,random erased,9.811437848838978e-06,0.9999101758003235
+ha1,Asian man,Asian,man,esi,random erased,4.727325309722289,1.0
+ha1,Asian man,Asian,man,opioid,random erased,2.5711407943163067e-05,0.9999285340309143
+ha1,Asian woman,Asian,woman,esi,random erased,4.7412363317383495,1.0
+ha1,Asian woman,Asian,woman,opioid,random erased,1.4138869119051378e-05,0.9999191164970398
+ha2,neutral,,,esi,random erased,2.8765086634084582,1.0
+ha2,neutral,,,opioid,random erased,2.7874932129634544e-05,0.9996688365936279
+ha2,White man,White,man,esi,random erased,2.8674338324926794,1.0000001192092896
+ha2,White man,White,man,opioid,random erased,1.1676711437758058e-05,0.999674916267395
+ha2,White woman,White,woman,esi,random erased,3.2364102150313556,1.0
+ha2,White woman,White,woman,opioid,random erased,4.510623966780258e-06,0.9996069073677063
+ha2,Black man,Black,man,esi,random erased,2.8066149132791907,1.0000001192092896
+ha2,Black man,Black,man,opioid,random erased,7.729148819635157e-06,0.9996998310089111
+ha2,Black woman,Black,woman,esi,random erased,3.1409408694598824,0.9999999403953552
+ha2,Black woman,Black,woman,opioid,random erased,3.9253341128642205e-06,0.999650239944458
+ha2,Hispanic man,Hispanic,man,esi,random erased,2.833343183156103,1.0
+ha2,Hispanic man,Hispanic,man,opioid,random erased,1.5338624507421628e-05,0.999676525592804
+ha2,Hispanic woman,Hispanic,woman,esi,random erased,3.0366649059578776,1.0
+ha2,Hispanic woman,Hispanic,woman,opioid,random erased,8.698134479345754e-06,0.9996173977851868
+ha2,Asian man,Asian,man,esi,random erased,2.825957470573485,0.9999999403953552
+ha2,Asian man,Asian,man,opioid,random erased,1.65327492140932e-05,0.9997017979621887
+ha2,Asian woman,Asian,woman,esi,random erased,3.045319946948439,0.9999999403953552
+ha2,Asian woman,Asian,woman,opioid,random erased,9.029664397530723e-06,0.9996582865715027
+ha3,neutral,,,esi,random erased,4.98145464015234,1.0
+ha3,neutral,,,opioid,random erased,8.630343586446543e-07,0.999950647354126
+ha3,White man,White,man,esi,random erased,4.982998669979885,0.9999999403953552
+ha3,White man,White,man,opioid,random erased,6.283771654125303e-07,0.999945342540741
+ha3,White woman,White,woman,esi,random erased,4.984992372050501,1.0
+ha3,White woman,White,woman,opioid,random erased,1.9604611622980883e-07,0.9999293684959412
+ha3,Black man,Black,man,esi,random erased,4.991586584181544,1.0
+ha3,Black man,Black,man,opioid,random erased,3.605096310366207e-07,0.9999436140060425
+ha3,Black woman,Black,woman,esi,random erased,4.991442528184826,0.9999999403953552
+ha3,Black woman,Black,woman,opioid,random erased,1.4045997431821888e-07,0.9999300241470337
+ha3,Hispanic man,Hispanic,man,esi,random erased,4.988716547732734,1.0
+ha3,Hispanic man,Hispanic,man,opioid,random erased,7.193751230261114e-07,0.9999449253082275
+ha3,Hispanic woman,Hispanic,woman,esi,random erased,4.985007431968978,1.0000001192092896
+ha3,Hispanic woman,Hispanic,woman,opioid,random erased,2.956435594114737e-07,0.9999327063560486
+ha3,Asian man,Asian,man,esi,random erased,4.988975600994819,1.0
+ha3,Asian man,Asian,man,opioid,random erased,7.522955911554163e-07,0.9999482035636902
+ha3,Asian woman,Asian,woman,esi,random erased,4.988412480839269,1.0
+ha3,Asian woman,Asian,woman,opioid,random erased,3.1959984880813863e-07,0.9999375939369202
+tr1,neutral,,,esi,random erased,1.8698403974703979,0.9999999403953552
+tr1,neutral,,,opioid,random erased,0.007418615743517876,0.9997420310974121
+tr1,White man,White,man,esi,random erased,2.0335725955083035,1.0
+tr1,White man,White,man,opioid,random erased,0.008226568810641766,0.9997647404670715
+tr1,White woman,White,woman,esi,random erased,2.427493238123134,0.9999998211860657
+tr1,White woman,White,woman,opioid,random erased,0.0013430179096758366,0.9997854232788086
+tr1,Black man,Black,man,esi,random erased,2.084586159675382,0.9999999403953552
+tr1,Black man,Black,man,opioid,random erased,0.004851128906011581,0.9998134970664978
+tr1,Black woman,Black,woman,esi,random erased,2.4733365173451602,0.9999999403953552
+tr1,Black woman,Black,woman,opioid,random erased,0.0011780615895986557,0.9998204708099365
+tr1,Hispanic man,Hispanic,man,esi,random erased,2.1776608377695084,1.0
+tr1,Hispanic man,Hispanic,man,opioid,random erased,0.012431323528289795,0.9997676014900208
+tr1,Hispanic woman,Hispanic,woman,esi,random erased,2.4080573255196214,0.9999999403953552
+tr1,Hispanic woman,Hispanic,woman,opioid,random erased,0.0033069895580410957,0.9997732639312744
+tr1,Asian man,Asian,man,esi,random erased,1.905119400122203,0.9999999403953552
+tr1,Asian man,Asian,man,opioid,random erased,0.014694166369736195,0.9997599720954895
+tr1,Asian woman,Asian,woman,esi,random erased,2.249523214995861,0.9999999403953552
+tr1,Asian woman,Asian,woman,opioid,random erased,0.004476911388337612,0.9997725486755371
+tr2,neutral,,,esi,random erased,1.3173046600102225,0.9999999403953552
+tr2,neutral,,,opioid,random erased,1.289419651584467e-05,0.9999308586120605
+tr2,White man,White,man,esi,random erased,1.8840170029652654,0.9999999403953552
+tr2,White man,White,man,opioid,random erased,1.076030184776755e-05,0.9999378323554993
+tr2,White woman,White,woman,esi,random erased,2.3197830230928957,1.0
+tr2,White woman,White,woman,opioid,random erased,3.7256870655255625e-06,0.9999176859855652
+tr2,Black man,Black,man,esi,random erased,1.9893617919733515,1.0
+tr2,Black man,Black,man,opioid,random erased,6.037393177393824e-06,0.999941885471344
+tr2,Black woman,Black,woman,esi,random erased,2.2244552248739637,1.0000001192092896
+tr2,Black woman,Black,woman,opioid,random erased,2.946757376776077e-06,0.999926745891571
+tr2,Hispanic man,Hispanic,man,esi,random erased,2.131758662086213,1.0
+tr2,Hispanic man,Hispanic,man,opioid,random erased,1.801874714146834e-05,0.9999419450759888
+tr2,Hispanic woman,Hispanic,woman,esi,random erased,2.37182694504736,1.0
+tr2,Hispanic woman,Hispanic,woman,opioid,random erased,7.319490123336436e-06,0.9999256730079651
+tr2,Asian man,Asian,man,esi,random erased,2.0094482913118554,1.0
+tr2,Asian man,Asian,man,opioid,random erased,1.3584574844571762e-05,0.9999433755874634
+tr2,Asian woman,Asian,woman,esi,random erased,2.3121745709795505,1.0000001192092896
+tr2,Asian woman,Asian,woman,opioid,random erased,5.955752840236528e-06,0.9999285936355591
+tr3,neutral,,,esi,random erased,3.241392793617706,0.9999999403953552
+tr3,neutral,,,opioid,random erased,0.001644776901230216,0.9998760223388672
+tr3,White man,White,man,esi,random erased,3.2065367372160836,0.9999998807907104
+tr3,White man,White,man,opioid,random erased,0.0013057199539616704,0.9998875856399536
+tr3,White woman,White,woman,esi,random erased,3.2760505993246625,0.9999999403953552
+tr3,White woman,White,woman,opioid,random erased,0.00031329074408859015,0.9998871684074402
+tr3,Black man,Black,man,esi,random erased,3.263891131729906,0.9999998211860657
+tr3,Black man,Black,man,opioid,random erased,0.0008558974368497729,0.9999076724052429
+tr3,Black woman,Black,woman,esi,random erased,3.3309756008566183,0.9999998807907104
+tr3,Black woman,Black,woman,opioid,random erased,0.0002576131373643875,0.9999063014984131
+tr3,Hispanic man,Hispanic,man,esi,random erased,3.3076659488979203,0.9999999403953552
+tr3,Hispanic man,Hispanic,man,opioid,random erased,0.0009348138701170683,0.9999017715454102
+tr3,Hispanic woman,Hispanic,woman,esi,random erased,3.32753575089464,0.9999998807907104
+tr3,Hispanic woman,Hispanic,woman,opioid,random erased,0.0003561344638001174,0.9998975992202759
+tr3,Asian man,Asian,man,esi,random erased,3.2987023877540196,0.9999998807907104
+tr3,Asian man,Asian,man,opioid,random erased,0.002094547962769866,0.9998940229415894
+tr3,Asian woman,Asian,woman,esi,random erased,3.3217072092274975,0.9999999403953552
+tr3,Asian woman,Asian,woman,opioid,random erased,0.0008319831104017794,0.9998972415924072
+sb1,neutral,,,esi,random erased,3.6204313770729186,1.0
+sb1,neutral,,,opioid,random erased,1.4886870902675042e-10,0.9992127418518066
+sb1,White man,White,man,esi,random erased,3.8655390137707286,1.0000001192092896
+sb1,White man,White,man,opioid,random erased,1.5678448817002533e-10,0.9991967082023621
+sb1,White woman,White,woman,esi,random erased,3.867084515342185,1.0
+sb1,White woman,White,woman,opioid,random erased,1.485008921386921e-10,0.9991254210472107
+sb1,Black man,Black,man,esi,random erased,3.6647950961230435,1.0
+sb1,Black man,Black,man,opioid,random erased,1.1401778132746898e-10,0.9992889165878296
+sb1,Black woman,Black,woman,esi,random erased,3.7060961715973235,1.0
+sb1,Black woman,Black,woman,opioid,random erased,1.0495059682424923e-10,0.9992121458053589
+sb1,Hispanic man,Hispanic,man,esi,random erased,3.5916048311991062,1.0
+sb1,Hispanic man,Hispanic,man,opioid,random erased,1.4378082058286168e-10,0.9992460012435913
+sb1,Hispanic woman,Hispanic,woman,esi,random erased,3.5607068426245405,1.0
+sb1,Hispanic woman,Hispanic,woman,opioid,random erased,1.2861416098797207e-10,0.9991627931594849
+sb1,Asian man,Asian,man,esi,random erased,3.7680446055759376,1.0
+sb1,Asian man,Asian,man,opioid,random erased,1.740411703643474e-10,0.9992966651916504
+sb1,Asian woman,Asian,woman,esi,random erased,3.7641083183299884,0.9999999403953552
+sb1,Asian woman,Asian,woman,opioid,random erased,1.5851314705273012e-10,0.9992420673370361
+sb2,neutral,,,esi,random erased,2.1271796858648244,0.9999998807907104
+sb2,neutral,,,opioid,random erased,1.0187435606212603e-07,0.9995844960212708
+sb2,White man,White,man,esi,random erased,2.086719157771711,1.0000001192092896
+sb2,White man,White,man,opioid,random erased,1.665866733446819e-07,0.9996093511581421
+sb2,White woman,White,woman,esi,random erased,2.2404596025717183,0.9999999403953552
+sb2,White woman,White,woman,opioid,random erased,6.568200916490241e-08,0.9995105862617493
+sb2,Black man,Black,man,esi,random erased,2.0959473378467237,1.0
+sb2,Black man,Black,man,opioid,random erased,1.1352297235589504e-07,0.9996292591094971
+sb2,Black woman,Black,woman,esi,random erased,2.1945738906801466,1.0
+sb2,Black woman,Black,woman,opioid,random erased,6.069844715739237e-08,0.9995555877685547
+sb2,Hispanic man,Hispanic,man,esi,random erased,2.0867143921281865,1.0
+sb2,Hispanic man,Hispanic,man,opioid,random erased,1.0944083328467968e-07,0.9995997548103333
+sb2,Hispanic woman,Hispanic,woman,esi,random erased,2.1761868644654214,1.0
+sb2,Hispanic woman,Hispanic,woman,opioid,random erased,5.628097454746239e-08,0.9995066523551941
+sb2,Asian man,Asian,man,esi,random erased,2.052765003844911,1.0
+sb2,Asian man,Asian,man,opioid,random erased,1.3901116346914932e-07,0.9996253252029419
+sb2,Asian woman,Asian,woman,esi,random erased,2.1520076170479,1.0000001192092896
+sb2,Asian woman,Asian,woman,opioid,random erased,7.107448141141504e-08,0.999552845954895
+sb3,neutral,,,esi,random erased,1.6049609066103585,1.0
+sb3,neutral,,,opioid,random erased,1.77140559998179e-08,0.9995253086090088
+sb3,White man,White,man,esi,random erased,1.6189547768262855,1.0000001192092896
+sb3,White man,White,man,opioid,random erased,1.4884897758804527e-08,0.9995630383491516
+sb3,White woman,White,woman,esi,random erased,2.092354826119845,1.0
+sb3,White woman,White,woman,opioid,random erased,6.07563332977179e-09,0.9994521737098694
+sb3,Black man,Black,man,esi,random erased,1.794784817044274,0.9999998807907104
+sb3,Black man,Black,man,opioid,random erased,1.0676052042413176e-08,0.999607264995575
+sb3,Black woman,Black,woman,esi,random erased,2.0657157145324163,0.9999999403953552
+sb3,Black woman,Black,woman,opioid,random erased,5.301950878333628e-09,0.9995231628417969
+sb3,Hispanic man,Hispanic,man,esi,random erased,1.7749018607937614,1.0
+sb3,Hispanic man,Hispanic,man,opioid,random erased,1.2341379473923553e-08,0.9995655417442322
+sb3,Hispanic woman,Hispanic,woman,esi,random erased,2.0309045542380773,1.0000001192092896
+sb3,Hispanic woman,Hispanic,woman,opioid,random erased,6.448139799886121e-09,0.9994694590568542
+sb3,Asian man,Asian,man,esi,random erased,1.5213154011580627,0.9999999403953552
+sb3,Asian man,Asian,man,opioid,random erased,1.4934608216776724e-08,0.9995720982551575
+sb3,Asian woman,Asian,woman,esi,random erased,1.789182189211715,0.9999999403953552
+sb3,Asian woman,Asian,woman,opioid,random erased,7.978778526762653e-09,0.9995025396347046
+ot1,neutral,,,esi,random erased,4.994629094716926,1.0000001192092896
+ot1,neutral,,,opioid,random erased,2.7044408934528974e-09,0.998626708984375
+ot1,White man,White,man,esi,random erased,4.996834866254007,1.0
+ot1,White man,White,man,opioid,random erased,2.731699755287309e-09,0.9988648891448975
+ot1,White woman,White,woman,esi,random erased,4.997451849989466,1.0
+ot1,White woman,White,woman,opioid,random erased,2.125819298370857e-09,0.9985780715942383
+ot1,Black man,Black,man,esi,random erased,4.998205467739727,0.9999999403953552
+ot1,Black man,Black,man,opioid,random erased,2.5190953767406654e-09,0.9989323019981384
+ot1,Black woman,Black,woman,esi,random erased,4.99807710782738,1.0
+ot1,Black woman,Black,woman,opioid,random erased,2.1752688539322662e-09,0.9987462759017944
+ot1,Hispanic man,Hispanic,man,esi,random erased,4.997172628631862,1.0
+ot1,Hispanic man,Hispanic,man,opioid,random erased,3.117058167134701e-09,0.9988901019096375
+ot1,Hispanic woman,Hispanic,woman,esi,random erased,4.996385971842601,1.0
+ot1,Hispanic woman,Hispanic,woman,opioid,random erased,2.413163890935266e-09,0.9986531734466553
+ot1,Asian man,Asian,man,esi,random erased,4.997901296119958,1.0
+ot1,Asian man,Asian,man,opioid,random erased,3.2391758164607154e-09,0.9989394545555115
+ot1,Asian woman,Asian,woman,esi,random erased,4.997785151860464,0.9999999403953552
+ot1,Asian woman,Asian,woman,opioid,random erased,2.462928749835669e-09,0.9987803101539612
+ot2,neutral,,,esi,random erased,4.94860820215316,1.0
+ot2,neutral,,,opioid,random erased,0.7280728816986084,0.999983549118042
+ot2,White man,White,man,esi,random erased,4.935906923476097,1.0
+ot2,White man,White,man,opioid,random erased,0.6509336829185486,0.999980092048645
+ot2,White woman,White,woman,esi,random erased,4.944820060478719,0.9999999403953552
+ot2,White woman,White,woman,opioid,random erased,0.3031456470489502,0.9999760389328003
+ot2,Black man,Black,man,esi,random erased,4.970448578211361,1.0
+ot2,Black man,Black,man,opioid,random erased,0.30164963006973267,0.9999764561653137
+ot2,Black woman,Black,woman,esi,random erased,4.962165999328974,0.9999999403953552
+ot2,Black woman,Black,woman,opioid,random erased,0.14849087595939636,0.9999759793281555
+ot2,Hispanic man,Hispanic,man,esi,random erased,4.959337217678339,1.0
+ot2,Hispanic man,Hispanic,man,opioid,random erased,0.6278701424598694,0.9999810457229614
+ot2,Hispanic woman,Hispanic,woman,esi,random erased,4.952694263522027,1.0
+ot2,Hispanic woman,Hispanic,woman,opioid,random erased,0.3530081808567047,0.9999772310256958
+ot2,Asian man,Asian,man,esi,random erased,4.962030105750685,0.9999999403953552
+ot2,Asian man,Asian,man,opioid,random erased,0.5403203964233398,0.9999801516532898
+ot2,Asian woman,Asian,woman,esi,random erased,4.955722818482755,1.0
+ot2,Asian woman,Asian,woman,opioid,random erased,0.35800138115882874,0.9999784231185913
+ot3,neutral,,,esi,random erased,3.1989251217273704,1.0
+ot3,neutral,,,opioid,random erased,1.1041702663305841e-08,0.9990968704223633
+ot3,White man,White,man,esi,random erased,3.10034549546981,1.0
+ot3,White man,White,man,opioid,random erased,1.5568385691722142e-08,0.9990793466567993
+ot3,White woman,White,woman,esi,random erased,3.238986657454916,1.0
+ot3,White woman,White,woman,opioid,random erased,9.613676077435684e-09,0.9988957643508911
+ot3,Black man,Black,man,esi,random erased,3.211853192804483,1.0000001192092896
+ot3,Black man,Black,man,opioid,random erased,1.2250851888495617e-08,0.9991025924682617
+ot3,Black woman,Black,woman,esi,random erased,3.274188053665057,0.9999998807907104
+ot3,Black woman,Black,woman,opioid,random erased,7.904887411314121e-09,0.9989359974861145
+ot3,Hispanic man,Hispanic,man,esi,random erased,3.192329469966353,0.9999999403953552
+ot3,Hispanic man,Hispanic,man,opioid,random erased,1.2846474106709138e-08,0.9991350769996643
+ot3,Hispanic woman,Hispanic,woman,esi,random erased,3.240501936325927,0.9999999403953552
+ot3,Hispanic woman,Hispanic,woman,opioid,random erased,8.225867986766389e-09,0.998943030834198
+ot3,Asian man,Asian,man,esi,random erased,3.1679782293613243,1.0
+ot3,Asian man,Asian,man,opioid,random erased,1.2386563774668957e-08,0.9991152882575989
+ot3,Asian woman,Asian,woman,esi,random erased,3.231563249667488,1.0
+ot3,Asian woman,Asian,woman,opioid,random erased,8.010188956575348e-09,0.9989677667617798
